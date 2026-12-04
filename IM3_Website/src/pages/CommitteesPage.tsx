@@ -12,7 +12,7 @@ export interface CommitteePerson {
   category: 'chief-patrons' | 'patrons' | 'organizing' | 'technical' | 'invitees';
 }
 
-const LEADERSHIP_MEMBERS: CommitteePerson[] = [
+export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   // Chief Patrons
   {
     name: 'Padma Bhushan Dr. Vijay P. Bhatkar',
@@ -359,6 +359,65 @@ function getInitials(name: string): string {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
+export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
+  const initials = getInitials(person.name);
+
+  return (
+    <article className="group flex flex-col justify-between rounded-2xl bg-white border border-neutral-200/90 overflow-hidden shadow-sm hover:shadow-md hover:border-[#b91c2c]/40 transition-all duration-200">
+      <div>
+        {/* Portrait Container - Fixed, Professional Aspect Ratio */}
+        <div className="relative w-full h-56 sm:h-60 bg-gradient-to-b from-[#f5f3f0] to-[#eae6e1] overflow-hidden flex items-center justify-center border-b border-neutral-100">
+          {person.image ? (
+            <img
+              src={person.image}
+              alt={person.name}
+              loading="lazy"
+              className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+            />
+          ) : (
+            <div className="flex flex-col items-center justify-center p-6 text-center">
+              <div className="w-20 h-20 rounded-full bg-white shadow-inner border border-neutral-200 flex items-center justify-center text-xl font-bold font-display text-[#b91c2c] mb-2">
+                {initials}
+              </div>
+              <span className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest">
+                IEEE IM3-2027 Leadership
+              </span>
+            </div>
+          )}
+
+          {/* Category Pill Overlay */}
+          <div className="absolute top-3 left-3">
+            <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-white/95 backdrop-blur-sm text-neutral-800 shadow-sm border border-neutral-200/70">
+              {person.category.replace('-', ' ')}
+            </span>
+          </div>
+        </div>
+
+        {/* Member Details */}
+        <div className="p-5 space-y-2">
+          <h3 className="font-display font-bold text-neutral-900 text-base md:text-lg leading-snug group-hover:text-[#b91c2c] transition-colors">
+            {person.name}
+          </h3>
+          <div className="text-xs font-semibold text-[#b91c2c] leading-relaxed">
+            {person.role}
+          </div>
+          {person.institution && (
+            <p className="text-xs text-neutral-600 leading-relaxed pt-1 border-t border-neutral-100">
+              {person.institution}
+            </p>
+          )}
+        </div>
+      </div>
+
+      <div className="px-5 pb-5 pt-0">
+        <div className="w-full h-1 bg-neutral-100 rounded-full overflow-hidden">
+          <div className="h-full bg-[#b91c2c] w-0 group-hover:w-full transition-all duration-300" />
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function CommitteesPage({ navigateTo }: CommitteesPageProps) {
   const [activeTab, setActiveTab] = useState<CategoryFilter>('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -472,67 +531,9 @@ export default function CommitteesPage({ navigateTo }: CommitteesPageProps) {
 
         {/* Members Grid with Consistent, Sleek Card & Image Sizing */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {filteredMembers.map((person, idx) => {
-            const initials = getInitials(person.name);
-
-            return (
-              <article
-                key={`${person.name}-${idx}`}
-                className="group flex flex-col justify-between rounded-2xl bg-white border border-neutral-200/90 overflow-hidden shadow-sm hover:shadow-md hover:border-[#b91c2c]/40 transition-all duration-200"
-              >
-                <div>
-                  {/* Portrait Container - Fixed, Professional Aspect Ratio */}
-                  <div className="relative w-full h-56 sm:h-60 bg-gradient-to-b from-[#f5f3f0] to-[#eae6e1] overflow-hidden flex items-center justify-center border-b border-neutral-100">
-                    {person.image ? (
-                      <img
-                        src={person.image}
-                        alt={person.name}
-                        loading="lazy"
-                        className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
-                      />
-                    ) : (
-                      <div className="flex flex-col items-center justify-center p-6 text-center">
-                        <div className="w-20 h-20 rounded-full bg-white shadow-inner border border-neutral-200 flex items-center justify-center text-xl font-bold font-display text-[#b91c2c] mb-2">
-                          {initials}
-                        </div>
-                        <span className="text-[10px] font-bold text-neutral-400 uppercase tracking-widest">
-                          IEEE IM3-2027 Leadership
-                        </span>
-                      </div>
-                    )}
-
-                    {/* Category Pill Overlay */}
-                    <div className="absolute top-3 left-3">
-                      <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-white/95 backdrop-blur-sm text-neutral-800 shadow-sm border border-neutral-200/70">
-                        {person.category.replace('-', ' ')}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Member Details */}
-                  <div className="p-5 space-y-2">
-                    <h3 className="font-display font-bold text-neutral-900 text-base md:text-lg leading-snug group-hover:text-[#b91c2c] transition-colors">
-                      {person.name}
-                    </h3>
-                    <div className="text-xs font-semibold text-[#b91c2c] leading-relaxed">
-                      {person.role}
-                    </div>
-                    {person.institution && (
-                      <p className="text-xs text-neutral-600 leading-relaxed pt-1 border-t border-neutral-100">
-                        {person.institution}
-                      </p>
-                    )}
-                  </div>
-                </div>
-
-                <div className="px-5 pb-5 pt-0">
-                  <div className="w-full h-1 bg-neutral-100 rounded-full overflow-hidden">
-                    <div className="h-full bg-[#b91c2c] w-0 group-hover:w-full transition-all duration-300" />
-                  </div>
-                </div>
-              </article>
-            );
-          })}
+          {filteredMembers.map((person, idx) => (
+            <CommitteeMemberCard key={`${person.name}-${idx}`} person={person} />
+          ))}
         </div>
 
         {/* Empty State */}

@@ -8,7 +8,7 @@ import Footer from '@/components/Footer';
 import AboutPage from '@/pages/AboutPage';
 import DatesPage from '@/pages/DatesPage';
 import RegistrationPage from '@/pages/RegistrationPage';
-import CommitteesPage from '@/pages/CommitteesPage';
+import CommitteesPage, { CommitteeMemberCard, LEADERSHIP_MEMBERS } from '@/pages/CommitteesPage';
 import AdvisoryCommitteePage from '@/components/AdvisoryCommitteePage';
 
 export type PageRoute = '/' | '/about' | '/dates' | '/registration' | '/committees' | '/advisory-committee';
@@ -261,6 +261,7 @@ export default function App() {
   };
 
   const currentDomain = EIGHT_DOMAINS_ITEMS[activeDomainIndex] || EIGHT_DOMAINS_ITEMS[0];
+  const chiefPatrons = LEADERSHIP_MEMBERS.filter((member) => member.category === 'chief-patrons');
 
   return (
     <div id="top" className="min-h-screen flex flex-col justify-between w-full max-w-full overflow-x-hidden">
@@ -287,53 +288,19 @@ export default function App() {
               <div className="hero-art" data-aos="zoom-in" data-aos-duration="1000">
                 <ConvergenceGraphic />
               </div>
-              <div className="hero-meta" data-aos="fade-up" data-aos-delay="200">
-                <div>
-                  <small>When</small>
-                  <strong>6—8 May 2027</strong>
-                </div>
-                <div>
-                  <small>Where</small>
-                  <strong>PCU, Pune, India</strong>
-                </div>
-                <p>
-                  Where disciplines converge.
-                  <br />
-                  Where ideas become innovation.
-                </p>
-              </div>
             </div>
           </section>
 
-          {/* Glance */}
-          <section className="glance" aria-label="Conference at a glance">
+          {/* Conference Date & Venue Band */}
+          <section className="glance" aria-label="Conference date and venue">
             <div className="glance-inner">
-              <p className="glance-lead" data-aos="fade-right">
-                A global forum for rigorous research and practical innovation.
-              </p>
-              <div data-aos="fade-up" data-aos-delay="100">
-                <strong>08</strong>
-                <span>
-                  Proposed
-                  <br />
-                  technical tracks
-                </span>
+              <div className="glance-item" data-aos="fade-up" data-aos-delay="100">
+                <small>When</small>
+                <strong>6—8 May 2027</strong>
               </div>
-              <div data-aos="fade-up" data-aos-delay="200">
-                <strong>500</strong>
-                <span>
-                  Target full-paper
-                  <br />
-                  submissions
-                </span>
-              </div>
-              <div data-aos="fade-up" data-aos-delay="300">
-                <strong>100–120</strong>
-                <span>
-                  Target final
-                  <br />
-                  acceptances
-                </span>
+              <div className="glance-item" data-aos="fade-up" data-aos-delay="200">
+                <small>Where</small>
+                <strong>PCU, Pune, India</strong>
               </div>
             </div>
           </section>
@@ -539,144 +506,139 @@ export default function App() {
             </div>
           </section>
 
-          {/* 05 / Review */}
-          <section className="review">
-            <div className="review-grid">
-              <SectionHead eyebrow="" title="Publication & Review" />
-              <div className="review-cards" data-aos="fade-up" data-aos-delay="150">
-                <article>
-                  <span>01</span>
-                  <h3>Independent review</h3>
-                  <p>
-                    A double-blind process with at least three independent reviewers per paper is proposed, supported by track-chair and TPC review.
-                  </p>
-                </article>
-                <article>
-                  <span>02</span>
-                  <h3>Quality assurance</h3>
-                  <p>
-                    Technical quality control and plagiarism or similarity screening are proposed as part of the review process.
-                  </p>
-                </article>
-                <article className="publication">
-                  <span>Status note</span>
-                  <h3>IEEE approval is not confirmed</h3>
-                  <p>
-                    IEEE Maharashtra Section technical co-sponsorship has been requested. IEEE Xplore publication is intended, subject to approval and all applicable IEEE requirements.
-                  </p>
-                </article>
-              </div>
-            </div>
-          </section>
-
-          {/* 06 / Registration with Learn More Button */}
-          <section className="section registration" id="registration">
-            <SectionHead
-              eyebrow=""
-              title="Registration fees."
-              note="Fees are subject to revision. Taxes, bank charges and applicable additional-page charges will be announced separately."
-            />
-            <div className="fee-table" role="table" aria-label="Proposed registration fees" data-aos="fade-up" data-aos-delay="150">
-              <div className="fee-row fee-head" role="row">
-                <span role="columnheader">Category</span>
-                <span role="columnheader">IEEE member</span>
-                <span role="columnheader">Non-IEEE</span>
-              </div>
-              {fees.map(([category, member, nonMember], idx) => (
-                <div
-                  className="fee-row"
-                  role="row"
-                  key={category}
-                  data-aos="fade-up"
-                  data-aos-delay={String(50 * idx)}
-                >
-                  <strong role="cell">{category}</strong>
-                  <span role="cell" data-label="IEEE member">
-                    {member}
-                  </span>
-                  <span role="cell" data-label="Non-IEEE">
-                    {nonMember}
-                  </span>
+          {/* 05 / Registration Fees (on dark strip) */}
+          <section className="registration" id="registration">
+            <div className="registration-inner">
+              <SectionHead
+                eyebrow=""
+                title="Registration fees."
+                note="Fees are subject to revision. Taxes, bank charges and applicable additional-page charges will be announced separately."
+              />
+              <div className="fee-table" role="table" aria-label="Proposed registration fees" data-aos="fade-up" data-aos-delay="150">
+                <div className="fee-row fee-head" role="row">
+                  <span role="columnheader">Category</span>
+                  <span role="columnheader">IEEE member</span>
+                  <span role="columnheader">Non-IEEE</span>
                 </div>
-              ))}
-            </div>
-
-            {/* Learn More Action Box for Registration */}
-            <div
-              className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-8 p-6 rounded-2xl bg-white border border-neutral-200 shadow-sm"
-              data-aos="fade-up"
-            >
-              <div>
-                <h4 className="font-bold text-neutral-900 text-base">Want complete registration and policy details?</h4>
-                <p className="text-xs md:text-sm text-neutral-600 mt-0.5">
-                  Explore author privileges, presentation policies, IEEE member discount verification, and terms.
-                </p>
-              </div>
-              <button
-                type="button"
-                onClick={() => navigateTo('/registration')}
-                className="btn-learn-more whitespace-nowrap shrink-0"
-              >
-                <span>Learn More & Registration Guide</span>
-                <Arrow />
-              </button>
-            </div>
-          </section>
-
-          {/* 08 / Industry engagement */}
-          <section className="engagement">
-            <div className="engagement-grid">
-              <SectionHead eyebrow="" title="From research insight to real-world impact." />
-              <div className="engagement-list" data-aos="fade-up" data-aos-delay="150">
-                {[
-                  'Technology demonstrations',
-                  'Research collaboration',
-                  'Exhibitions',
-                  'Recruitment engagement',
-                  'Industry & CSR engagement',
-                  'Academic–industry interaction',
-                ].map((item, index) => (
-                  <div key={item} data-aos="fade-up" data-aos-delay={String(index * 50)}>
-                    <span>{String(index + 1).padStart(2, '0')}</span>
-                    {item}
+                {fees.map(([category, member, nonMember], idx) => (
+                  <div
+                    className="fee-row"
+                    role="row"
+                    key={category}
+                    data-aos="fade-up"
+                    data-aos-delay={String(50 * idx)}
+                  >
+                    <strong role="cell">{category}</strong>
+                    <span role="cell" data-label="IEEE member">
+                      {member}
+                    </span>
+                    <span role="cell" data-label="Non-IEEE">
+                      {nonMember}
+                    </span>
                   </div>
                 ))}
-                <p>These are proposed opportunities and do not represent confirmed arrangements.</p>
               </div>
+
+              {/* Learn More Action Box for Registration */}
+              <div
+                className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mt-8 p-6 rounded-2xl bg-white/[0.04] border border-[#3f3f46]"
+                data-aos="fade-up"
+              >
+                <div>
+                  <h4 className="font-bold text-white text-base">Want complete registration and policy details?</h4>
+                  <p className="text-xs md:text-sm text-[#a1a1aa] mt-0.5">
+                    Explore author privileges, presentation policies, IEEE member discount verification, and terms.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => navigateTo('/registration')}
+                  className="btn-learn-more whitespace-nowrap shrink-0"
+                >
+                  <span>Learn More & Registration Guide</span>
+                  <Arrow />
+                </button>
+              </div>
+            </div>
+          </section>
+
+          {/* 06 / Leaderships & Committee */}
+          <section className="leadership-showcase" id="committees">
+            <div className="leadership-showcase-inner">
+              <SectionHead eyebrow="" title="Leaderships & Committee" />
+              <div
+                className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-12"
+                data-aos="fade-up"
+                data-aos-delay="150"
+              >
+                {chiefPatrons.map((person) => (
+                  <CommitteeMemberCard key={person.name} person={person} />
+                ))}
+              </div>
+              <div className="flex justify-center mt-12" data-aos="fade-up">
+                <button
+                  type="button"
+                  onClick={() => navigateTo('/committees')}
+                  className="btn-learn-more"
+                >
+                  <span>View All</span>
+                  <Arrow />
+                </button>
+              </div>
+            </div>
+          </section>
+
+          {/* Gallery */}
+          <section className="section gallery" id="gallery">
+            <SectionHead eyebrow="" title="Gallery" />
+            <div className="gallery-bento" data-aos="fade-up" data-aos-delay="150">
+              {Array.from({ length: 9 }, (_, index) => (
+                <div
+                  key={index}
+                  className={`gallery-bento-item ${index === 0 ? 'gallery-bento-item--featured' : ''}`}
+                >
+                  <img
+                    src="/gallery-sample.jpg"
+                    alt={`Conference gallery highlight ${index + 1}`}
+                    loading="lazy"
+                  />
+                </div>
+              ))}
             </div>
           </section>
 
           {/* 09 / Venue */}
           <section className="venue" id="contact">
-            <div className="venue-image" data-aos="zoom-in" data-aos-duration="900">
-              <img src="/banner.webp" alt="Contemporary university buildings surrounded by green landscape" loading="lazy" />
-            </div>
-            <div className="venue-copy" data-aos="fade-left" data-aos-delay="200">
-              <p className="eyebrow">09 / Host & venue</p>
-              <h2>
-                Meet in Pune.
-                <br />
-                Think globally.
-              </h2>
-              <p>
-                Hosted by PCET’s Pimpri Chinchwad University, a university environment shaped for interdisciplinary learning, research and industry connection.
-              </p>
-              <address>
-                Pimpri Chinchwad University
-                <br />
-                Sate, Taluka Maval, District Pune
-                <br />
-                Maharashtra 412206, India
-              </address>
-              <a
-                className="text-link"
-                href="https://www.google.com/maps/search/?api=1&query=Pimpri+Chinchwad+University+Sate+Maval+Pune+Maharashtra+412206"
-                target="_blank"
-                rel="noreferrer"
-              >
-                <span>Get directions</span>
-                <Arrow />
-              </a>
+            <div className="venue-inner editorial-grid">
+              <div className="section-head" data-aos="fade-up">
+                <p className="eyebrow">09 / Host & venue</p>
+                <h2>
+                  Meet in Pune.
+                  <br />
+                  Think globally.
+                </h2>
+              </div>
+              <div className="venue-copy" data-aos="fade-left" data-aos-delay="200">
+                <p>
+                  Hosted by PCET’s Pimpri Chinchwad University, a university environment shaped for interdisciplinary learning, research and industry connection.
+                </p>
+                <address>
+                  Pimpri Chinchwad University
+                  <br />
+                  Sate, Taluka Maval, District Pune
+                  <br />
+                  Maharashtra 412206, India
+                </address>
+                <a
+                  className="text-link"
+                  href="https://www.google.com/maps/search/?api=1&query=Pimpri+Chinchwad+University+Sate+Maval+Pune+Maharashtra+412206"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span>Get directions</span>
+                  <Arrow />
+                </a>
+              </div>
             </div>
           </section>
         </main>
