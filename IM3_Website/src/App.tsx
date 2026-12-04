@@ -76,6 +76,28 @@ const fees = [
   ['International Delegate', 'USD 100', 'USD 125'],
 ];
 
+const collaborators = [
+  { name: 'Mahatma Phule Krishi Vidyapeeth', src: '/Collaborators/Mahatma_Phule_Krishi_Vidyapeeth_logo.webp' },
+  { name: 'MAS', src: '/Collaborators/mas_logo.webp' },
+  { name: 'MRSI', src: '/Collaborators/mrsi_logo.webp' },
+];
+
+const sponsors = [
+  { name: 'Astute', src: '/Sponsors/Astute_logo.webp' },
+  { name: 'Digitech', src: '/Sponsors/digitech_logo.webp' },
+  { name: 'IR Tech', src: '/Sponsors/IR_Tech_logo.webp' },
+  { name: 'NIBE', src: '/Sponsors/NIBE_logo.webp' },
+  { name: 'Shimadzu', src: '/Sponsors/shimadzu_logo.webp' },
+];
+
+const galleryImages = [
+  { alt: 'IM3 Conference main stage highlight', src: '/Gallery_Images/im3-main.webp' },
+  { alt: 'Formal conference seating scene', src: '/Gallery_Images/Formal%20Conference%20Seating%20Scene.webp' },
+  { alt: 'Conference keynote and session moment', src: '/Gallery_Images/images%20(1).webp' },
+  { alt: 'Conference panel and audience gathering', src: '/Gallery_Images/images%20(2).webp' },
+  { alt: 'Conference event highlight', src: '/Gallery_Images/Screenshot%202026-12-04%20214701.webp' },
+];
+
 // Clean inline SVG arrow - never renders as missing font glyph [x]
 function Arrow({ className = 'w-3.5 h-3.5' }: { className?: string }) {
   return (
@@ -307,36 +329,48 @@ export default function App() {
 
           {/* 01 / About Section with Learn More Button */}
           <section className="section about" id="about">
-            <div className="editorial-grid">
-              <SectionHead eyebrow="" title="About The Conference" />
-              <div className="about-copy" data-aos="fade-left" data-aos-delay="150">
-                <p className="lede">
-                  IEEE IM3-2027 brings researchers, educators and industry together to explore the space where disciplines meet—and where rigorous ideas become useful innovation.
-                </p>
-                <div className="two-col-copy">
-                  <p>
-                    Hosted by PCET’s Pimpri Chinchwad University, the conference is conceived as an international platform for multidisciplinary research, peer exchange and meaningful academia–industry engagement.
+            <div className="about-layout">
+              <div className="about-left">
+                <SectionHead eyebrow="" title="About The Conference" />
+                <article className="about-card">
+                  <span className="about-card-label">Objectives & Impact</span>
+                  <p className="about-paragraph">
+                    IM3-2027 seeks to promote high-quality research, encourage emerging technologies and real-world applications, create opportunities for faculty members, scholars and students, and strengthen partnerships among universities, research organizations and industries. The conference is also expected to enhance PCU’s national and international visibility, expand multidisciplinary research networks, increase publication and collaboration opportunities, encourage technology transfer, and contribute to the University’s research, innovation ecosystem and academic excellence, while fostering inclusive dialogue and practical solutions to complex global and societal challenges.
                   </p>
-                  <p>
-                    The proposed programme combines reviewed oral presentations, poster sessions and collaboration opportunities, with an emphasis on clear methodology, evidence and societal relevance.
-                  </p>
-                </div>
+                </article>
+              </div>
+              <div className="about-blocks">
+                {[
+                  {
+                    label: 'Vision & Scope',
+                    text: 'IM3-2027 aims to build upon the foundation established by IM3-2026 and further strengthen Pimpri Chinchwad University’s position as an international platform for multidisciplinary research, innovation and knowledge exchange. The conference will bring together researchers, academicians, scientists, industry professionals and students across science, engineering, technology, healthcare, agriculture, management, law and social sciences. It will emphasize rigorous peer review, high-impact technical sessions, meaningful industry–academia engagement, interdisciplinary problem-solving and sustained international research collaborations.',
+                  },
+                  {
+                    label: 'Global Participation',
+                    text: 'The conference expects academic and research engagement from countries including the USA, UK, South Korea, Australia, Germany, South Africa, Ireland, Japan, Sweden and Slovenia, alongside eminent scientists, academicians and industry leaders.',
+                  },
+                ].map((item) => (
+                  <article key={item.label} className="about-card">
+                    <span className="about-card-label">{item.label}</span>
+                    <p className="about-paragraph">{item.text}</p>
+                  </article>
+                ))}
+              </div>
 
-                {/* Learn More Action Row */}
-                <div className="flex flex-wrap items-center gap-4 pt-4">
-                  <button
-                    type="button"
-                    onClick={() => navigateTo('/about')}
-                    className="btn-learn-more"
-                  >
-                    <span>Learn More About IEEE IM3-2027 & PCU</span>
-                    <Arrow />
-                  </button>
-                  <a className="text-link" href="#tracks">
-                    <span>Explore Technical Tracks</span>
-                    <Arrow />
-                  </a>
-                </div>
+              {/* Learn More Action Row */}
+              <div className="about-actions">
+                <button
+                  type="button"
+                  onClick={() => navigateTo('/about')}
+                  className="btn-learn-more"
+                >
+                  <span>Learn More About IEEE IM3-2027 & PCU</span>
+                  <Arrow />
+                </button>
+                <a className="text-link !mt-0" href="#tracks">
+                  <span>Explore Technical Tracks</span>
+                  <Arrow />
+                </a>
               </div>
             </div>
           </section>
@@ -588,18 +622,67 @@ export default function App() {
             </div>
           </section>
 
+          {/* Collaborators & Sponsors */}
+          <section className="partners-showcase" aria-label="Collaborators and Sponsors">
+            <div className="partners-showcase-inner">
+              <div
+                className="bg-white rounded-2xl border border-neutral-200/80 shadow-[0_4px_20px_rgba(0,0,0,0.06)] p-10 md:p-[50px] space-y-10"
+                data-aos="fade-up"
+                data-aos-delay="100"
+              >
+                <div className="space-y-6 text-center">
+                  <h3 className="font-display text-sm md:text-base font-bold uppercase tracking-[0.16em] text-[#b91c2c]">
+                    Collaborators
+                  </h3>
+                  <div className="flex flex-wrap items-center justify-center gap-10 md:gap-[70px]">
+                    {collaborators.map((item) => (
+                      <div key={item.src} className="flex items-center justify-center px-3 py-2">
+                        <img
+                          src={item.src}
+                          alt={item.name}
+                          loading="lazy"
+                          className="h-[70px] sm:h-20 md:h-[100px] w-auto max-w-[225px] object-contain transition-transform duration-200 hover:scale-105"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="border-t border-neutral-200/80" />
+
+                <div className="space-y-6 text-center">
+                  <h3 className="font-display text-sm md:text-base font-bold uppercase tracking-[0.16em] text-[#b91c2c]">
+                    Sponsors
+                  </h3>
+                  <div className="flex flex-wrap items-center justify-center gap-10 md:gap-[60px]">
+                    {sponsors.map((item) => (
+                      <div key={item.src} className="flex items-center justify-center px-3 py-2">
+                        <img
+                          src={item.src}
+                          alt={item.name}
+                          loading="lazy"
+                          className="h-[60px] sm:h-[70px] md:h-20 w-auto max-w-[215px] object-contain transition-transform duration-200 hover:scale-105"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
           {/* Gallery */}
           <section className="section gallery" id="gallery">
             <SectionHead eyebrow="" title="Gallery" />
             <div className="gallery-bento" data-aos="fade-up" data-aos-delay="150">
-              {Array.from({ length: 9 }, (_, index) => (
+              {galleryImages.map((image, index) => (
                 <div
-                  key={index}
+                  key={image.src}
                   className={`gallery-bento-item ${index === 0 ? 'gallery-bento-item--featured' : ''}`}
                 >
                   <img
-                    src="/gallery-sample.jpg"
-                    alt={`Conference gallery highlight ${index + 1}`}
+                    src={image.src}
+                    alt={image.alt}
                     loading="lazy"
                   />
                 </div>
