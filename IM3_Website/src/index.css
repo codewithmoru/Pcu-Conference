@@ -126,11 +126,14 @@ h1 em { color: var(--crimson); font-style: normal; }
 .axis { position: absolute; background: var(--crimson); opacity: .3; }
 .axis-x { height: 1px; width: 92%; left: 4%; top: 48%; }
 .axis-y { width: 1px; height: 90%; left: 50%; top: 5%; }
-.core-title { position: absolute; z-index: 3; left: 50%; top: 48%; transform: translate(-50%, -50%); width: min(46vw, 540px); margin: 0; padding: 1.8rem 1.6rem; background: var(--crimson); color: var(--white); box-shadow: 12px 12px 0 var(--burgundy); text-align: center; text-transform: uppercase; animation: core-pulse 5s ease-in-out infinite; }
+.core-title { position: absolute; z-index: 3; left: 50%; top: 48%; transform: translate(-50%, -50%); width: min(46vw, 540px); margin: 0; padding: 1.4rem 1.6rem; background: var(--crimson); color: var(--white); box-shadow: 12px 12px 0 var(--burgundy); text-align: center; text-transform: uppercase; animation: core-pulse 5s ease-in-out infinite; }
 .core-title span, .core-title strong, .core-title em { display: block; font-family: var(--display); font-style: normal; font-weight: 700; letter-spacing: -.055em; line-height: .94; }
-.core-title span { font-size: clamp(0.85rem, 1.4vw, 1.25rem); letter-spacing: .12em; margin-bottom: .5rem; }
-.core-title strong { font-size: clamp(2.1rem, 4.4vw, 4.6rem); }
-.core-title em { color: var(--white); font-size: clamp(1.7rem, 3.6vw, 3.7rem); }
+.core-title .core-logos { display: flex; flex-direction: row; align-items: center; justify-content: center; gap: 0.75rem; margin-bottom: 0.85rem; letter-spacing: normal; transform: translateX(5%); }
+.core-logo-im3 { height: clamp(76px, 8.6vw, 108px); width: clamp(76px, 8.6vw, 108px); object-fit: contain; border-radius: 9999px; display: block; flex-shrink: 0; }
+.core-logo-maharashtra { height: clamp(22px, 2.6vw, 32px); width: auto; max-width: 100%; object-fit: contain; display: block; }
+.core-title span:not(.core-logos) { font-size: clamp(0.85rem, 1.4vw, 1.25rem); letter-spacing: .12em; margin-bottom: .45rem; }
+.core-title strong { font-size: clamp(2rem, 4vw, 4.2rem); }
+.core-title em { color: var(--white); font-size: clamp(1.6rem, 3.3vw, 3.4rem); }
 .planet { position: absolute; width: 1px; height: 1px; }
 .planet b { position: absolute; left: 50%; top: 50%; min-width: max-content; transform: translate(-50%, -50%); border: 1px solid var(--crimson); border-radius: 999px; padding: .65rem 1rem; background: var(--white); color: var(--crimson); box-shadow: 0 0 0 7px rgb(255 255 255 / 75%); font: 600 .68rem/1 var(--display); letter-spacing: .02em; animation: label-counterspin 32s linear infinite; }
 .orbit-one .planet b { animation-duration: 18s; }.orbit-two .planet b { animation: label-spin 28s linear infinite; }.orbit-three .planet b { animation-duration: 38s; }
@@ -757,12 +760,14 @@ h1 em { color: var(--crimson); font-style: normal; }
 
 @media (max-width: 980px) {
   .nav-links { display: none; position: absolute; top: 78px; inset-inline: 0; background: var(--white); padding: 2rem var(--gutter); border-bottom: 1px solid var(--border); flex-direction: column; align-items: flex-start; }
-  .nav-links.open { display: flex; }.nav-cta { margin-left: auto; }.menu-toggle { display: block; }
+  .nav-links.open { display: flex; }.nav-cta { margin-left: auto; }.menu-toggle { display: block; order: -1; cursor: pointer; }
   .hero-art { min-height: 520px; max-width: 100%; overflow: hidden; }
   .orbit-one { width: min(30vw, 250px); }
   .orbit-two { width: min(48vw, 390px); }
   .orbit-three { width: min(66vw, 530px); }
-  .core-title { width: min(52vw, 420px); padding: 1.5rem 1.25rem; }
+  .core-title { width: min(54vw, 440px); padding: 1.25rem 1.1rem; }
+  .core-logo-im3 { height: 82px; width: 82px; }
+  .core-logo-maharashtra { height: 26px; }
   .editorial-grid, .about-layout { grid-template-columns: 1fr; gap: 2.5rem; }
   .about-actions { grid-column: auto; }
   .papers-grid { grid-template-columns: 1fr; gap: 2rem; }
@@ -771,7 +776,7 @@ h1 em { color: var(--crimson); font-style: normal; }
 }
 
 @media (max-width: 680px) {
-  .site-header { height: 68px; }.nav-shell { gap: .5rem; }.nav-links { top: 68px; }.nav-cta { display: none; }
+  .site-header { height: 68px; }.nav-shell { gap: .5rem; justify-content: flex-start; }.nav-links { top: 68px; }.nav-cta { display: none; }
   .mobile-nav-cta { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.75rem 1.4rem; background: var(--crimson); color: var(--white) !important; font-size: 0.8rem; font-weight: 600; border-radius: 8px; margin-top: 0.5rem; }
   .brand { width: 150px; height: 48px; }
   .hero { min-height: auto; }.hero-grid { min-height: auto; padding-top: 1rem; width: 100%; overflow: hidden; }
@@ -780,10 +785,13 @@ h1 em { color: var(--crimson); font-style: normal; }
   .orbit-one { width: min(40vw, 180px); }
   .orbit-two { width: min(60vw, 260px); }
   .orbit-three { width: min(78vw, 340px); }
-  .core-title { width: min(64vw, 280px); padding: 1.2rem 0.8rem; box-shadow: 8px 8px 0 var(--burgundy); }
-  .core-title span { font-size: 0.72rem; margin-bottom: 0.3rem; }
-  .core-title strong { font-size: clamp(1.5rem, 7vw, 2.2rem); }
-  .core-title em { font-size: clamp(1.2rem, 5.2vw, 1.7rem); }
+  .core-title { width: min(68vw, 300px); padding: 1rem 0.8rem; box-shadow: 8px 8px 0 var(--burgundy); }
+  .core-title .core-logos { gap: 0.55rem; margin-bottom: 0.55rem; }
+  .core-logo-im3 { height: 64px; width: 64px; }
+  .core-logo-maharashtra { height: 21px; }
+  .core-title span:not(.core-logos) { font-size: 0.72rem; margin-bottom: 0.3rem; }
+  .core-title strong { font-size: clamp(1.45rem, 6.5vw, 2.1rem); }
+  .core-title em { font-size: clamp(1.15rem, 4.8vw, 1.65rem); }
   .planet b { font-size: .52rem; padding: .32rem .5rem; white-space: nowrap; box-shadow: 0 0 0 4px rgb(255 255 255 / 75%); }
   .glance-inner { grid-template-columns: 1fr; gap: 1.5rem; padding: 1.75rem var(--gutter); }
   .glance-item + .glance-item { padding-left: 0; padding-top: 1.5rem; border-left: 0; border-top: 1px solid rgb(255 255 255 / 25%); }
@@ -814,9 +822,12 @@ h1 em { color: var(--crimson); font-style: normal; }
   .orbit-one { width: 38vw; }
   .orbit-two { width: 56vw; }
   .orbit-three { width: 74vw; }
-  .core-title { width: 62vw; padding: 0.95rem 0.6rem; box-shadow: 6px 6px 0 var(--burgundy); }
-  .core-title strong { font-size: clamp(1.3rem, 6.5vw, 1.8rem); }
-  .core-title em { font-size: clamp(1rem, 4.8vw, 1.4rem); }
+  .core-title { width: 66vw; padding: 0.85rem 0.6rem; box-shadow: 6px 6px 0 var(--burgundy); }
+  .core-title .core-logos { gap: 0.45rem; }
+  .core-logo-im3 { height: 54px; width: 54px; }
+  .core-logo-maharashtra { height: 17px; }
+  .core-title strong { font-size: clamp(1.25rem, 6vw, 1.7rem); }
+  .core-title em { font-size: clamp(0.95rem, 4.5vw, 1.35rem); }
   .planet b { font-size: .45rem; padding: .24rem .4rem; }
 }
 

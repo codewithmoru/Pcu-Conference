@@ -152,6 +152,18 @@ function ConvergenceGraphic() {
       <div className="axis axis-x" />
       <div className="axis axis-y" />
       <h1 className="core-title" id="hero-title">
+        <span className="core-logos">
+          <img
+            src="/ieee-im3-logo.webp"
+            alt="IEEE IM3-2027"
+            className="core-logo-im3"
+          />
+          <img
+            src="/ieee-maharashtra.webp"
+            alt="IEEE Maharashtra Section"
+            className="core-logo-maharashtra"
+          />
+        </span>
         <span>IEEE</span>
         <span>International</span>
         <strong>Master-Mind</strong>
