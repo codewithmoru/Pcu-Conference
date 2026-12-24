@@ -29,28 +29,22 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'chief-patrons',
   },
   {
-    name: 'Prof. Shekhar C. Mande',
-    role: 'Chief Patron',
-    institution: 'President, INSA; Former Director General, CSIR',
-    image: '/Leadership_&_Committee/Prof._Shekhar_Mande.webp',
-    category: 'chief-patrons',
-  },
-  {
     name: 'Padma Shri Shri Prataprao Pawar',
     role: 'Chief Patron',
     institution: 'Indian Industrialist; Chairman, Sakal Media',
     image: '/Leadership_&_Committee/Prataprao_Pawar.webp',
     category: 'chief-patrons',
   },
+  {
+    name: 'Prof. Shekhar C. Mande',
+    role: 'Chief Patron',
+    institution: 'President, INSA; Former Director General, CSIR',
+    image: '/Leadership_&_Committee/Prof._Shekhar_Mande.webp',
+    category: 'chief-patrons',
+  },
+  
 
   // Patrons
-  {
-    name: 'Honourable Harshwardhan S. Patil',
-    role: 'Patron',
-    institution: 'Chancellor, PCU; Trustee, PCET',
-    image: '/Leadership_&_Committee/Harshwardhan_Patil.webp',
-    category: 'patrons',
-  },
   {
     name: 'Shri Dnyaneshwar P. Landge',
     role: 'Patron',
@@ -80,6 +74,13 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'patrons',
   },
   {
+    name: 'Honourable Harshwardhan S. Patil',
+    role: 'Patron',
+    institution: 'Chancellor, PCU; Trustee, PCET',
+    image: '/Leadership_&_Committee/Harshwardhan_Patil.webp',
+    category: 'patrons',
+  },
+  {
     name: 'Dr. Girish Desai',
     role: 'Patron',
     institution: 'Executive Director, PCET',
@@ -98,7 +99,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Dr. Bharat Kale',
     role: 'General Chair',
-    institution: 'Director, R&D, PCU',
+    institution: 'General Chair,D irector, R&D, PCU',
     image: '/Leadership_&_Committee/Bharat_Kale.webp',
     category: 'organizing',
   },
@@ -124,17 +125,17 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'organizing',
   },
   {
-    name: 'Dr. Vijay Patil',
-    role: 'Organizing Co-Secretary',
-    institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Vijay_Patil.webp',
-    category: 'organizing',
-  },
-  {
     name: 'Dr. Ramdar Biradar',
     role: 'Organizing Co-Secretary',
     institution: 'PCU Pune',
     image: '/Leadership_&_Committee/Ramdar_Biradar.webp',
+    category: 'organizing',
+  },
+  {
+    name: 'Dr. Amit Patil',
+    role: 'Organizing Co-Secretary',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Amit_Patil.webp',
     category: 'organizing',
   },
   {
@@ -147,8 +148,22 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Dr. Swati Shirke-Deshmukh',
     role: 'Conference Co-Convener & Co-Organizing Chair',
-    institution: 'PCU Pune',
+    institution: 'IEEE Student Branch Advisor, PCU Pune',
     image: '/Leadership_&_Committee/Swati_Shirke_Deshmukh.webp',
+    category: 'organizing',
+  },
+  {
+    name: 'Mr. Moreshwar A. Mahale',
+    role: 'Web Chair',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Moreshwar_Mahale.webp',
+    category: 'organizing',
+  },
+  {
+    name: 'Mr. Pritam Lalwani',
+    role: 'Co-Web Chair',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Pritam_Lalwani.webp',
     category: 'organizing',
   },
 
@@ -160,13 +175,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     image: '/Leadership_&_Committee/Jaydeep_Patil.webp',
     category: 'technical',
   },
-  {
-    name: 'Dr. Amit Patil',
-    role: 'Technical Program Chair',
-    institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Amit_Patil.webp',
-    category: 'technical',
-  },
+  
   {
     name: 'Dr. Amit Gadekar',
     role: 'Technical Program Co-Chair',
@@ -179,6 +188,13 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     role: 'Technical Program Co-Chair',
     institution: 'PCU Pune',
     image: '/Leadership_&_Committee/Bhushan_Chaudhari.webp',
+    category: 'technical',
+  },
+  {
+    name: 'Dr. Ketan Desale',
+    role: 'Technical Program Co-Chair',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Ketan_Desale.webp',
     category: 'technical',
   },
   {
@@ -196,24 +212,10 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'technical',
   },
   {
-    name: 'Mr. Shankar Patil',
-    role: 'Finance Chair',
+    name: 'Dr. Pallavi Ahire',
+    role: 'Publication Chair',
     institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Shankar_Patil.webp',
-    category: 'technical',
-  },
-  {
-    name: 'Ms. Shalaka Sarode',
-    role: 'Finance Chair',
-    institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Shalaka_Sarode.webp',
-    category: 'technical',
-  },
-  {
-    name: 'Mr. Satpalshing Rajput',
-    role: 'Co-Finance Chair',
-    institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Satpalsingh_Rajput.webp',
+    image: '/Leadership_&_Committee/Pallavi_Ahire.webp',
     category: 'technical',
   },
   {
@@ -224,19 +226,28 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'technical',
   },
   {
+    name: 'Mr. Shankar Patil',
+    role: 'Finance Chair',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Shankar_Patil.webp',
+    category: 'technical',
+  },
+  
+  {
+    name: 'Mr. Satpalsingh Rajput',
+    role: 'Co-Finance Chair',
+    institution: 'PCU Pune',
+    image: '/Leadership_&_Committee/Satpalsingh_Rajput.webp',
+    category: 'technical',
+  },
+  {
     name: 'Mr. Deepak Pandey',
     role: 'Hospitality Chair',
     institution: 'PCU Pune',
     image: '/Leadership_&_Committee/Deepak_Pandey.webp',
     category: 'technical',
   },
-  {
-    name: 'Mr. Mahesh Mahajan',
-    role: 'IT Support Chair',
-    institution: 'PCU Pune',
-    image: '/Leadership_&_Committee/Mahesh_Mahajan.webp',
-    category: 'technical',
-  },
+  
   {
     name: 'Mr. Shivam Sarsar',
     role: 'Promotion, Media & Marketing Chair',
@@ -345,8 +356,40 @@ const CATEGORY_TABS: { id: CategoryFilter; label: string }[] = [
   { id: 'chief-patrons', label: 'Chief Patrons' },
   { id: 'patrons', label: 'Patrons' },
   { id: 'organizing', label: 'General & Organizing Chairs' },
-  { id: 'technical', label: 'Technical Leadership' },
+  { id: 'technical', label: 'Technical & Supportive Leadership' },
   { id: 'invitees', label: 'Eminent Invitees' },
+];
+
+const DESIGNATION_SECTIONS: {
+  id: Exclude<CategoryFilter, 'all'>;
+  title: string;
+  subtitle: string;
+}[] = [
+  {
+    id: 'chief-patrons',
+    title: 'Chief Patrons',
+    subtitle: 'Eminent national leaders and scientific visionaries guiding IEEE IM3-2027.',
+  },
+  {
+    id: 'patrons',
+    title: 'Patrons',
+    subtitle: 'Trustees and institutional leadership of PCET and Pimpri Chinchwad University.',
+  },
+  {
+    id: 'organizing',
+    title: 'General & Organizing Chairs',
+    subtitle: 'Conference chairs, conveners, and organizing secretaries leading execution.',
+  },
+  {
+    id: 'technical',
+    title: 'Technical & Supportive Leadership',
+    subtitle: 'Technical program, publication, finance, sponsorship, and operational chairs.',
+  },
+  {
+    id: 'invitees',
+    title: 'Eminent Invitees',
+    subtitle: 'Distinguished international researchers and special academic invitees.',
+  },
 ];
 
 function getInitials(name: string): string {
@@ -364,15 +407,15 @@ export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
 
   return (
     <article className="group flex flex-col justify-between rounded-2xl bg-white border border-neutral-200/90 overflow-hidden shadow-sm hover:shadow-md hover:border-[#b91c2c]/40 transition-all duration-200">
-      <div>
+      <div className="flex-1 flex flex-col">
         {/* Portrait Container - Fixed, Professional Aspect Ratio */}
-        <div className="relative w-full h-56 sm:h-60 bg-gradient-to-b from-[#f5f3f0] to-[#eae6e1] overflow-hidden flex items-center justify-center border-b border-neutral-100">
+        <div className="relative w-full h-56 sm:h-60 bg-gradient-to-b from-[#f5f3f0] to-[#eae6e1] overflow-hidden flex items-center justify-center border-b border-neutral-100 shrink-0">
           {person.image ? (
             <img
               src={person.image}
               alt={person.name}
               loading="lazy"
-              className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-105"
+              className="w-full h-full object-contain object-center md:object-cover md:object-top transition-transform duration-300 md:group-hover:scale-105"
             />
           ) : (
             <div className="flex flex-col items-center justify-center p-6 text-center">
@@ -394,18 +437,20 @@ export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
         </div>
 
         {/* Member Details */}
-        <div className="p-5 space-y-2">
-          <h3 className="font-display font-bold text-neutral-900 text-base md:text-lg leading-snug group-hover:text-[#b91c2c] transition-colors">
+        <div className="p-5 flex-1 flex flex-col gap-2">
+          <h3 className="font-display font-bold text-neutral-900 text-[15px] sm:text-base leading-snug min-h-[2.75rem] group-hover:text-[#b91c2c] transition-colors">
             {person.name}
           </h3>
-          <div className="text-xs font-semibold text-[#b91c2c] leading-relaxed">
+          <div className="text-xs font-semibold text-[#b91c2c] leading-snug min-h-[2.25rem]">
             {person.role}
           </div>
-          {person.institution && (
-            <p className="text-xs text-neutral-600 leading-relaxed pt-1 border-t border-neutral-100">
-              {person.institution}
-            </p>
-          )}
+          <div className="pt-2 border-t border-neutral-100 min-h-[2.5rem]">
+            {person.institution && (
+              <p className="text-xs text-neutral-600 leading-snug">
+                {person.institution}
+              </p>
+            )}
+          </div>
         </div>
       </div>
 
@@ -420,19 +465,22 @@ export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
 
 export default function CommitteesPage({ navigateTo }: CommitteesPageProps) {
   const [activeTab, setActiveTab] = useState<CategoryFilter>('all');
-  const [searchQuery, setSearchQuery] = useState('');
 
-  const filteredMembers = useMemo(() => {
-    return LEADERSHIP_MEMBERS.filter((member) => {
-      const matchesCategory = activeTab === 'all' || member.category === activeTab;
-      const matchesSearch =
-        searchQuery.trim() === '' ||
-        member.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        member.role.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (member.institution && member.institution.toLowerCase().includes(searchQuery.toLowerCase()));
-      return matchesCategory && matchesSearch;
-    });
-  }, [activeTab, searchQuery]);
+  const visibleSections = useMemo(() => {
+    const sectionsToShow =
+      activeTab === 'all'
+        ? DESIGNATION_SECTIONS
+        : DESIGNATION_SECTIONS.filter((section) => section.id === activeTab);
+
+    return sectionsToShow
+      .map((section) => ({
+        ...section,
+        members: LEADERSHIP_MEMBERS.filter((member) => member.category === section.id),
+      }))
+      .filter((section) => section.members.length > 0);
+  }, [activeTab]);
+
+  const totalDisplayed = visibleSections.reduce((sum, section) => sum + section.members.length, 0);
 
   return (
     <div className="min-h-screen bg-[#faf9f6] text-neutral-900">
@@ -470,8 +518,8 @@ export default function CommitteesPage({ navigateTo }: CommitteesPageProps) {
 
       {/* Main Container */}
       <div className="max-w-[1240px] mx-auto px-6 md:px-12 py-12 md:py-16 space-y-10">
-        {/* Filter Controls & Search */}
-        <div className="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 pb-6 border-b border-neutral-200">
+        {/* Filter Controls */}
+        <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-neutral-200">
           {/* Category Tabs */}
           <div className="flex flex-wrap items-center gap-2" role="tablist">
             {CATEGORY_TABS.map((tab) => {
@@ -494,66 +542,51 @@ export default function CommitteesPage({ navigateTo }: CommitteesPageProps) {
               );
             })}
           </div>
-
-          {/* Search Bar */}
-          <div className="relative w-full lg:w-72">
-            <input
-              type="text"
-              placeholder="Search by name, role, or institute..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              className="w-full px-4 py-2 pl-9 rounded-xl bg-white border border-neutral-300 text-xs text-neutral-900 placeholder:text-neutral-400 focus:outline-none focus:border-[#b91c2c] focus:ring-1 focus:ring-[#b91c2c]"
-            />
-            <svg
-              className="w-4 h-4 text-neutral-400 absolute left-3 top-2.5"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
-          </div>
         </div>
 
         {/* Member Count Indicator */}
         <div className="flex items-center justify-between text-xs text-neutral-500 font-medium">
-          <span>Showing <strong>{filteredMembers.length}</strong> committee members</span>
+          <span>Showing <strong>{totalDisplayed}</strong> committee members</span>
           {activeTab !== 'all' && (
             <button
               type="button"
               onClick={() => setActiveTab('all')}
-              className="text-[#b91c2c] hover:underline"
+              className="text-[#b91c2c] hover:underline cursor-pointer"
             >
-              Clear filter
+              Show all designations
             </button>
           )}
         </div>
 
-        {/* Members Grid with Consistent, Sleek Card & Image Sizing */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
-          {filteredMembers.map((person, idx) => (
-            <CommitteeMemberCard key={`${person.name}-${idx}`} person={person} />
+        {/* Grouped Designation Sections with Title Bar & Member Cards */}
+        <div className="space-y-12">
+          {visibleSections.map((section) => (
+            <section key={section.id} className="space-y-6" aria-labelledby={`section-${section.id}`}>
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 px-5 py-4 rounded-2xl bg-white border border-neutral-200/90 border-l-4 border-l-[#b91c2c] shadow-sm">
+                <div>
+                  <h2
+                    id={`section-${section.id}`}
+                    className="font-display text-xl md:text-2xl font-bold text-neutral-950 tracking-tight"
+                  >
+                    {section.title}
+                  </h2>
+                  <p className="text-xs md:text-sm text-neutral-500 mt-0.5">
+                    {section.subtitle}
+                  </p>
+                </div>
+                <span className="inline-flex items-center self-start sm:self-center px-3 py-1 rounded-full text-xs font-bold bg-[#fef2f2] text-[#b91c2c] border border-[#fecaca] shrink-0">
+                  {section.members.length} {section.members.length === 1 ? 'Member' : 'Members'}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                {section.members.map((person, idx) => (
+                  <CommitteeMemberCard key={`${person.name}-${idx}`} person={person} />
+                ))}
+              </div>
+            </section>
           ))}
         </div>
-
-        {/* Empty State */}
-        {filteredMembers.length === 0 && (
-          <div className="py-20 text-center space-y-4">
-            <div className="text-4xl">🔍</div>
-            <h3 className="text-lg font-bold text-neutral-900">No committee members matched your search</h3>
-            <p className="text-sm text-neutral-500">Try modifying your keyword or switching category tabs.</p>
-            <button
-              type="button"
-              onClick={() => {
-                setSearchQuery('');
-                setActiveTab('all');
-              }}
-              className="btn-learn-more"
-            >
-              Reset Filters
-            </button>
-          </div>
-        )}
 
         {/* Bottom Navigation CTA */}
         <section className="p-8 md:p-12 rounded-3xl bg-white border border-neutral-200 text-center space-y-6 mt-16">
