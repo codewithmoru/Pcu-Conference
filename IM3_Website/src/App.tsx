@@ -17,14 +17,14 @@ const conferenceDates: Step[] = [
   {
     title: 'Call for Papers',
     description: 'Official announcement and paper submission portal opened for all eight multidisciplinary technical tracks.',
-    dateBadge: '15 NOV',
-    year: '2026',
+    dateBadge: '15 JAN',
+    year: '2027',
     colorTheme: 'crimson',
   },
   {
     title: 'Initial Paper Submission Deadline',
     description: 'Last date for authors to submit full-length original research papers for double-blind peer review.',
-    dateBadge: '15 FEB',
+    dateBadge: '20 FEB',
     year: '2027',
     colorTheme: 'blue',
   },
@@ -298,7 +298,7 @@ export default function App() {
   const chiefPatrons = LEADERSHIP_MEMBERS.filter((member) => member.category === 'chief-patrons');
 
   return (
-    <div id="top" className="min-h-screen flex flex-col justify-between w-full max-w-full overflow-x-hidden">
+    <div id="top" className="min-h-screen flex flex-col justify-between w-full max-w-full overflow-x-clip">
       <a className="skip-link" href="#main">
         Skip to content
       </a>
@@ -330,11 +330,11 @@ export default function App() {
             <div className="glance-inner">
               <div className="glance-item" data-aos="fade-up" data-aos-delay="100">
                 <small>When</small>
-                <strong>6—8 May 2027</strong>
+                <strong>6th—8th May 2027</strong>
               </div>
               <div className="glance-item" data-aos="fade-up" data-aos-delay="200">
                 <small>Where</small>
-                <strong>PCU, Pune, India</strong>
+                <strong>Pimpri Chinchwad University, Maharashtra, India</strong>
               </div>
             </div>
           </section>
@@ -413,11 +413,10 @@ export default function App() {
                       role="tab"
                       aria-selected={isActive}
                       onClick={() => handleDomainSelect(index)}
-                      className={`inline-flex items-center gap-2 px-3.5 py-1.5 text-xs font-semibold rounded-full border transition-all duration-200 cursor-pointer ${
-                        isActive
-                          ? 'bg-[#b91c2c] text-white border-[#b91c2c] shadow-md scale-105'
-                          : 'bg-white/90 text-neutral-700 border-neutral-300 hover:border-[#b91c2c] hover:text-[#b91c2c]'
-                      }`}
+                      className={`inline-flex items-center gap-2 px-3.5 py-1.5 text-xs font-semibold rounded-full border transition-all duration-200 cursor-pointer ${isActive
+                        ? 'bg-[#b91c2c] text-white border-[#b91c2c] shadow-md scale-105'
+                        : 'bg-white/90 text-neutral-700 border-neutral-300 hover:border-[#b91c2c] hover:text-[#b91c2c]'
+                        }`}
                     >
                       <span className="font-mono opacity-80">{String(index + 1).padStart(2, '0')}</span>
                       <span className="hidden md:inline">{item.title}</span>
@@ -688,7 +687,7 @@ export default function App() {
 
           {/* Gallery */}
           <section className="section gallery" id="gallery">
-            <SectionHead eyebrow="" title="Gallery" />
+            <SectionHead eyebrow="" title="Gallery IM3-2026" />
             <div className="gallery-bento" data-aos="fade-up" data-aos-delay="150">
               {galleryImages.map((image, index) => (
                 <div
