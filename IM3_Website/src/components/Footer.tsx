@@ -120,6 +120,14 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
                 >
                   Dates
                 </SpecularButton>
+                <SpecularButton
+  size="sm"
+  radius={12}
+  followMouse
+  onClick={() => handleNavClick('/submission-guidelines')}
+>
+  Submission Guidelines
+</SpecularButton>
 
                 <SpecularButton
                   size="sm"
@@ -127,6 +135,7 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
                   followMouse
                   onClick={() => handleNavClick('/registration')}
                 >
+
                   Registration
                 </SpecularButton>
 

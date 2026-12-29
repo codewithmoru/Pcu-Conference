@@ -3,6 +3,7 @@ import HowItWorks, { type Step } from '@/components/ui/how-it-works';
 import FlexCarousel, { type FlexCarouselRef, EIGHT_DOMAINS_ITEMS } from '@/components/ui/FlexCarousel';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import SubmissionGuidelinesPage from '@/pages/SubmissionGuidelinesPage';
 
 // Subpage components
 import AboutPage from '@/pages/AboutPage';
@@ -11,8 +12,7 @@ import RegistrationPage from '@/pages/RegistrationPage';
 import CommitteesPage, { CommitteeMemberCard, LEADERSHIP_MEMBERS } from '@/pages/CommitteesPage';
 import AdvisoryCommitteePage from '@/components/AdvisoryCommitteePage';
 
-export type PageRoute = '/' | '/about' | '/dates' | '/registration' | '/committees' | '/advisory-committee';
-
+export type PageRoute = '/' | '/about' | '/dates' | '/submission-guidelines' | '/registration' | '/committees' | '/advisory-committee';
 const conferenceDates: Step[] = [
   {
     title: 'Call for Papers',
@@ -190,6 +190,7 @@ function getInitialRoute(): PageRoute {
 
   if (hash.startsWith('#/about') || path === '/about') return '/about';
   if (hash.startsWith('#/dates') || path === '/dates') return '/dates';
+  if (hash.startsWith('#/submission-guidelines') || path === '/submission-guidelines') return '/submission-guidelines';
   if (hash.startsWith('#/registration') || path === '/registration') return '/registration';
   if (
     hash.startsWith('#/committees') ||
@@ -309,6 +310,7 @@ export default function App() {
       {/* Router View Switcher */}
       {currentRoute === '/about' && <AboutPage navigateTo={navigateTo} />}
       {currentRoute === '/dates' && <DatesPage navigateTo={navigateTo} />}
+      {currentRoute === '/submission-guidelines' && <SubmissionGuidelinesPage />}
       {currentRoute === '/registration' && <RegistrationPage navigateTo={navigateTo} />}
       {currentRoute === '/committees' && <CommitteesPage navigateTo={navigateTo} />}
       {currentRoute === '/advisory-committee' && <AdvisoryCommitteePage navigateTo={navigateTo} />}
