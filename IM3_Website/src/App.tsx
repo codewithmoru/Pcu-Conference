@@ -516,6 +516,9 @@ export default function App() {
                 <p>
                   Original, unpublished research aligned with the conference tracks and interdisciplinary applications is invited. Submissions should demonstrate technical rigour, clear methodology, evidence and attention to reproducibility and practical or societal relevance.
                 </p>
+                <p>
+                  The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
+                </p>
                 <ul>
                   <li>Proposed double-blind peer review</li>
                   <li>Oral and poster presentation formats</li>
