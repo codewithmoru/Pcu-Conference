@@ -11,6 +11,7 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
   const navItems = [
     { label: 'About', path: '/about' },
     { label: 'Dates', path: '/dates' },
+    { label: 'Submission Guidelines', path: '/submission-guidelines' },
     { label: 'Registration', path: '/registration' },
     { label: 'Leadership & Committee', path: '/committees' },
     { label: 'Advisory Committee', path: '/advisory-committee' },

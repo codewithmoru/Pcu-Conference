@@ -63,7 +63,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     name: 'Shri Vitthal S. Kalbhor',
     role: 'Patron',
     institution: 'Secretary, PCET',
-    image: '/Leadership_&_Committee/Vitthal_Kalbhor.webp',
+    image: '/Leadership_&_Committee/Vitthal_Kalbhor copy.webp',
     category: 'patrons',
   },
   {
@@ -84,7 +84,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     name: 'Dr. Girish Desai',
     role: 'Patron',
     institution: 'Executive Director, PCET',
-    image: '/Leadership_&_Committee/Girish_Desai.webp',
+    image: '/Leadership_&_Committee/Girish_Desai copy.webp',
     category: 'patrons',
   },
   {
@@ -99,7 +99,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Dr. Bharat Kale',
     role: 'General Chair',
-    institution: 'General Chair,D irector, R&D, PCU',
+    institution: 'Director, R&D, PCU',
     image: '/Leadership_&_Committee/Bharat_Kale.webp',
     category: 'organizing',
   },
@@ -107,55 +107,55 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     name: 'Dr. Shankar Deosarkar',
     role: 'Co-General Chair & International Relations Chair',
     institution: 'Director, IRO, PCU',
-    image: '/Leadership_&_Committee/Shankar_Deosarkar.webp',
+    image: '/Leadership_&_Committee/DrShankarDeosarkar.webp',
     category: 'organizing',
   },
   {
     name: 'Dr. Anil Maheshwari',
     role: 'Organizing Secretary',
-    institution: 'PCU Pune',
+    institution: 'Registrar, PCU',
     image: '/Leadership_&_Committee/Anil_Maheshwari.webp',
     category: 'organizing',
   },
   {
     name: 'Dr. Sachin Pawar',
     role: 'Organizing Secretary',
-    institution: 'PCU Pune',
+    institution: 'Dean Academics (Engineering), PCU ',
     image: '/Leadership_&_Committee/Sachin_Pawar.webp',
     category: 'organizing',
   },
   {
-    name: 'Dr. Ramdar Biradar',
+    name: 'Dr. Ramdas Biradar',
     role: 'Organizing Co-Secretary',
-    institution: 'PCU Pune',
+    institution: 'Professor and Director (Outreach & Admissions),PCU',
     image: '/Leadership_&_Committee/Ramdar_Biradar.webp',
     category: 'organizing',
   },
   {
     name: 'Dr. Amit Patil',
     role: 'Organizing Co-Secretary',
-    institution: 'PCU Pune',
+    institution: 'Dean, Pune Management School, PCU',
     image: '/Leadership_&_Committee/Amit_Patil.webp',
     category: 'organizing',
   },
   {
     name: 'Dr. Rahul G. Sonkamble',
     role: 'Conference Convener & Organizing Chair',
-    institution: 'PCU Pune',
+    institution: 'Assistant Professor, CSE, PCU',
     image: '/Leadership_&_Committee/Rahul_Sonkamble.webp',
     category: 'organizing',
   },
   {
     name: 'Dr. Swati Shirke-Deshmukh',
     role: 'Conference Co-Convener & Co-Organizing Chair',
-    institution: 'IEEE Student Branch Advisor, PCU Pune',
+    institution: 'Head, CSE (AI & ML), IEEE Student Branch Advisor, PCU ',
     image: '/Leadership_&_Committee/Swati_Shirke_Deshmukh.webp',
     category: 'organizing',
   },
   {
     name: 'Mr. Moreshwar A. Mahale',
     role: 'Web Chair',
-    institution: 'PCU Pune',
+    institution: 'Assistant Professor, PCU',
     image: '/Leadership_&_Committee/Moreshwar_Mahale.webp',
     category: 'organizing',
   },
@@ -171,7 +171,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Dr. Jaydeep Patil',
     role: 'Technical Program Chair',
-    institution: 'PCU Pune',
+    institution: 'HoD (CSE-AIML) and Professor, PCU',
     image: '/Leadership_&_Committee/Jaydeep_Patil.webp',
     category: 'technical',
   },
@@ -179,14 +179,14 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Dr. Amit Gadekar',
     role: 'Technical Program Co-Chair',
-    institution: 'PCU Pune',
+    institution: 'Professor (CSE-AIDS), PCU',
     image: '/Leadership_&_Committee/Amit_Gadekar.webp',
     category: 'technical',
   },
   {
     name: 'Dr. Bhushan Chaudhari',
     role: 'Technical Program Co-Chair',
-    institution: 'PCU Pune',
+    institution: 'Professor and Head (R&D and IR), SoET, PCU',
     image: '/Leadership_&_Committee/Bhushan_Chaudhari.webp',
     category: 'technical',
   },
@@ -198,37 +198,37 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
     category: 'technical',
   },
   {
-    name: 'Dr. Anand Rajavat',
+    name: 'Dr. Anand Singh Rajavat',
     role: 'Publication Chair',
-    institution: 'PCU Pune',
+    institution: 'Professor and Director (Ph.D. Programme), PCU',
     image: '/Leadership_&_Committee/Anand_Rajavat.webp',
     category: 'technical',
   },
   {
     name: 'Dr. Abhijeet Banubakode',
     role: 'Publication Chair',
-    institution: 'PCU Pune',
+    institution: 'Professor and Dean, SoCA, PCU',
     image: '/Leadership_&_Committee/Abhijeet_Banubakode.webp',
     category: 'technical',
   },
   {
     name: 'Dr. Pallavi Ahire',
     role: 'Publication Chair',
-    institution: 'PCU Pune',
+    institution: 'HoD and Associate Professor (CSE), PCU',
     image: '/Leadership_&_Committee/Pallavi_Ahire.webp',
     category: 'technical',
   },
   {
     name: 'Dr. Pranav Charkha',
     role: 'Sponsorship Chair',
-    institution: 'PCU Pune',
+    institution: 'Professor, PCU',
     image: '/Leadership_&_Committee/Pranav_Charkha.webp',
     category: 'technical',
   },
   {
     name: 'Mr. Shankar Patil',
     role: 'Finance Chair',
-    institution: 'PCU Pune',
+    institution: 'Deputy Finance Officer, PCU',
     image: '/Leadership_&_Committee/Shankar_Patil.webp',
     category: 'technical',
   },
@@ -236,14 +236,14 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Mr. Satpalsingh Rajput',
     role: 'Co-Finance Chair',
-    institution: 'PCU Pune',
+    institution: 'HoD and Associate Professor (CSE-AIDS), PCU',
     image: '/Leadership_&_Committee/Satpalsingh_Rajput.webp',
     category: 'technical',
   },
   {
     name: 'Mr. Deepak Pandey',
     role: 'Hospitality Chair',
-    institution: 'PCU Pune',
+    institution: 'Campus Incharge, PCU',
     image: '/Leadership_&_Committee/Deepak_Pandey.webp',
     category: 'technical',
   },
@@ -251,7 +251,7 @@ export const LEADERSHIP_MEMBERS: CommitteePerson[] = [
   {
     name: 'Mr. Shivam Sarsar',
     role: 'Promotion, Media & Marketing Chair',
-    institution: 'PCU Pune',
+    institution: 'Head of Marketing, PCU',
     image: '/Leadership_&_Committee/Shivam_Sarsar.webp',
     category: 'technical',
   },
@@ -356,7 +356,7 @@ const CATEGORY_TABS: { id: CategoryFilter; label: string }[] = [
   { id: 'chief-patrons', label: 'Chief Patrons' },
   { id: 'patrons', label: 'Patrons' },
   { id: 'organizing', label: 'General & Organizing Chairs' },
-  { id: 'technical', label: 'Technical & Supportive Leadership' },
+  { id: 'technical', label: 'Technical & Support Leadership' },
   { id: 'invitees', label: 'Eminent Invitees' },
 ];
 
@@ -402,8 +402,7 @@ function getInitials(name: string): string {
   return (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
 }
 
-export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
-  const initials = getInitials(person.name);
+export function CommitteeMemberCard({ person }: { person: CommitteePerson }) { const initials = getInitials(person.name);
 
   return (
     <article className="group flex flex-col justify-between rounded-2xl bg-white border border-neutral-200/90 overflow-hidden shadow-sm hover:shadow-md hover:border-[#b91c2c]/40 transition-all duration-200">
@@ -431,7 +430,18 @@ export function CommitteeMemberCard({ person }: { person: CommitteePerson }) {
           {/* Category Pill Overlay */}
           <div className="absolute top-3 left-3">
             <span className="inline-block px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider bg-white/95 backdrop-blur-sm text-neutral-800 shadow-sm border border-neutral-200/70">
-              {person.category.replace('-', ' ')}
+            {(person.role === 'Patron'
+  ? person.institution?.split(',')[0] || person.role
+  : person.role === 'Chief Patron'
+  ? person.institution?.split(';')[0] || person.role
+  : person.role)
+  .replace('Founder Director General, C-DAC', 'Founder Director General')
+  .replace('Former Vice-Chancellor, ICT Mumbai', 'Former VC')
+  .replace('Indian Industrialist', 'Chairman, Sakal Media')
+  .replace('Co-General Chair & International Relations Chair', 'Co-General Chair')
+  .replace('Conference Convener & Organizing Chair', 'Organizing Chair')
+  .replace('Conference Co-Convener & Co-Organizing Chair', 'Co-Organizing Chair')
+  .replace('Promotion, Media & Marketing Chair', 'Media & Marketing Chair')}
             </span>
           </div>
         </div>
