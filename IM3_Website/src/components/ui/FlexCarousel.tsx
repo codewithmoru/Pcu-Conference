@@ -41,53 +41,50 @@ export interface FlexCarouselProps {
 
 export const EIGHT_DOMAINS_ITEMS: FlexCarouselItem[] = [
   {
-    title: 'Computational Intelligence',
-    subtitle: 'Track 01 · AI, Machine Learning & Computing',
-    description: 'Artificial intelligence, machine learning, neural architectures, data-driven systems, quantum computing, and cybernetic applications.',
-    tags: ['Artificial Intelligence', 'Data Systems', 'Neural Networks', 'Cybernetics']
+    title: 'Artificial Intelligence, Machine Learning, and Data Science',
+    subtitle: 'Track A',
+    description: 'AI/ML, Generative AI, Data Analytics, Computer Vision, NLP, Explainable AI, Trustworthy AI, Computational Intelligence, Intelligent Decision Systems.',
   },
   {
-    title: 'Materials & Manufacturing',
-    subtitle: 'Track 02 · Smart Production & Materials Science',
-    description: 'Advanced materials science, smart composites, additive manufacturing, intelligent automation, and sustainable nanotechnology.',
-    tags: ['Smart Fabrication', 'Nanomaterials', 'Robotic Assembly', 'Composites']
+    title: 'Cybersecurity, Blockchain, and Digital Trust',
+    subtitle: 'Track B',
+    description: 'Cybersecurity, Network Security, Digital Identity, Blockchain, Distributed Ledgers, Privacy-Preserving Computing, Secure Systems, Digital Forensics.',
   },
   {
-    title: 'Healthcare Innovation',
-    subtitle: 'Track 03 · Medical Technologies & Wellbeing',
-    description: 'Interdisciplinary medical diagnostics, biomedical engineering, wearable bio-sensors, and healthcare informatics.',
-    tags: ['Biomedical Tech', 'Diagnostics', 'Health Informatics', 'Bio-Sensors']
+    title: 'Allied Health and Pharmaceutical Sciences',
+    subtitle: 'Track C',
+    description: 'Digital Health, Clinical Intelligence, Pharmaceutical Sciences, Biomedical Analytics, Drug Discovery, Health Informatics, AI-enabled Healthcare.',
   },
   {
-    title: 'Sustainable Systems',
-    subtitle: 'Track 04 · Energy, Climate & Infrastructure',
-    description: 'Clean energy transitions, grid resilience, climate-adaptive infrastructure, and circular environmental engineering.',
-    tags: ['Clean Energy', 'Circular Economy', 'Resilient Grids', 'Climate Tech']
+    title: 'Embedded Intelligent Systems',
+    subtitle: 'Track D',
+    description: 'Embedded Systems, IoT, Cyber-Physical Systems, Edge Intelligence, Sensors, Robotics, Automation, Communication, Smart Devices.',
   },
   {
-    title: 'Engineering Futures',
-    subtitle: 'Track 05 · Automation, Robotics & Systems',
-    description: 'Next-generation mechatronics, autonomous cyber-physical systems, Industrial IoT, and embedded intelligent devices.',
-    tags: ['Autonomous Systems', 'Industrial IoT', 'Mechatronics', 'Embedded Systems']
+    title: 'Sustainable Ecosystems and Green Initiatives',
+    subtitle: 'Track E',
+    description: 'Climate-Resilient Systems, Renewable Energy, Circular Economy, Waste Management, Green Computing, Environmental Monitoring, Sustainable Infrastructure.',
   },
   {
-    title: 'Agriculture & Food Systems',
-    subtitle: 'Track 06 · AgriTech & Food Resilience',
-    description: 'Smart precision agriculture, supply chain telemetry, sustainable crop resilience, and automated agro-processing.',
-    tags: ['Precision Agri', 'Supply Chain', 'Food Security', 'Agro-Robotics']
+    title: 'Materials, Nanotechnology, Semiconductor, and Quantum Technologies',
+    subtitle: 'Track F',
+    description: 'Advanced and Smart Materials, Nanoscience, Semiconductor Technologies, Quantum Materials/Computing, Characterization, Devices, Materials Informatics.',
   },
   {
-    title: 'Science & Society',
-    subtitle: 'Track 07 · Technology, Ethics & Policy',
-    description: 'Responsible computing, socio-technical policy frameworks, digital transformation governance, and societal equity.',
-    tags: ['AI Governance', 'Tech Policy', 'Societal Impact', 'Ethics in Tech']
+    title: 'Industry 5.0, Smart Manufacturing, and Digital Twins',
+    subtitle: 'Track G',
+    description: 'Human-Centric Manufacturing, Digital Twins, Smart Factories, Industrial AI, Predictive Maintenance, Supply Chains, Robotics, Resilient Production Systems.',
   },
   {
-    title: 'Interdisciplinary Frontiers',
-    subtitle: 'Track 08 · Convergent Research Paradigms',
-    description: 'Breakthrough multidisciplinary research bridging established disciplines to pioneer innovative technological domains.',
-    tags: ['Cross-Domain', 'Convergent Tech', 'Emerging Science', 'Frontier Research']
-  }
+    title: 'Interdisciplinary Frontiers: Social Sciences, Management, and Agricultural Technologies',
+    subtitle: 'Track H',
+    description: 'Technology-Enabled Management, Fintech, Education, Social Innovation, Agri-Tech, Smart Farming, Supply Chains, Public Systems, Multidisciplinary Applications.',
+  },
+  {
+    title: 'Cloud Computing',
+    subtitle: 'Track I',
+    description: 'Cloud Infrastructure, Edge Computing, Cloud Security, Big Data on Cloud, Serverless Computing, Cloud-Native Applications, Scalable Architectures.',
+  },
 ];
 
 // Distinctive theme accent for each domain track

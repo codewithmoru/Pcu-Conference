@@ -67,7 +67,7 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
             <div className="footer-cta-wrapper">
               <p className="footer-cta-label">Featured Destination</p>
               <SpecularButton
-                href="https://pcupune.in/international-mastermind/"
+                href="https://pcu.edu.in/"
                 target="_blank"
                 variant="featured"
                 size="lg"
@@ -75,7 +75,7 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
                 followMouse
                 autoAnimate
               >
-                <span>Official Conference Website</span>
+                <span>Official University Website</span>
                 <svg
                   className="w-3.5 h-3.5 inline-block ml-1"
                   viewBox="0 0 24 24"

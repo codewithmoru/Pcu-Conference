@@ -21,8 +21,8 @@ export default function DatesPage({ navigateTo }: DatesPageProps) {
     {
       step: '01',
       dateBadge: '15',
-      month: 'NOV',
-      year: '2026',
+      month: 'JAN',
+      year: '2027',
       title: 'Call for Papers Announcement',
       phase: 'Phase 1 · Submissions',
       description:
@@ -32,7 +32,7 @@ export default function DatesPage({ navigateTo }: DatesPageProps) {
     },
     {
       step: '02',
-      dateBadge: '15',
+      dateBadge: '20',
       month: 'FEB',
       year: '2027',
       title: 'Initial Paper Submission Deadline',
@@ -151,7 +151,7 @@ export default function DatesPage({ navigateTo }: DatesPageProps) {
           <div className="p-5 rounded-2xl bg-white border border-neutral-200 text-center">
             <span className="text-xs font-bold uppercase tracking-wider text-neutral-400">Phase 01</span>
             <div className="font-display font-bold text-neutral-900 text-base md:text-lg mt-1">Submissions</div>
-            <div className="text-xs text-[#b91c2c] font-semibold mt-1">Nov 2026 – Feb 2027</div>
+            <div className="text-xs text-[#b91c2c] font-semibold mt-1">Jan 2027 – Feb 2027</div>
           </div>
           <div className="p-5 rounded-2xl bg-white border border-neutral-200 text-center">
             <span className="text-xs font-bold uppercase tracking-wider text-neutral-400">Phase 02</span>

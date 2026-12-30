@@ -94,8 +94,8 @@ export default function AboutPage({ navigateTo }: AboutPageProps) {
               <span>Host University & Partners</span>
             </div>
             <h1 className="text-3xl md:text-5xl lg:text-6xl font-display font-bold tracking-tight text-neutral-950 leading-[1.1] mb-6">
-              Where disciplines meet. <br />
-              <span className="text-[#b91c2c]">Where ideas become impact.</span>
+              About <br />
+              <span className="text-[#b91c2c]">IEEE IM3-2027</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-600 leading-relaxed font-normal">
               IEEE IM3-2027 is a selective international conference hosted by PCET’s Pimpri Chinchwad University, Pune, bringing together world-class researchers, engineers, educators, and industry pioneers to solve challenges at the convergence of technology, materials, and society.

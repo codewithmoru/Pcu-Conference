@@ -44,67 +44,74 @@ export default function SubmissionGuidelinesPage() {
         icon: 'brain',
         title: 'Artificial Intelligence, Machine Learning & Data Science',
         description:
-          'Artificial intelligence, machine learning, data science, computational intelligence and intelligent decision systems.',
+          'AI/ML, Generative AI, Data Analytics, Computer Vision, NLP, Explainable AI, Trustworthy AI, Computational Intelligence, Intelligent Decision Systems.',
       },
       {
         id: 'B',
         icon: 'shield',
         title: 'Cybersecurity, Blockchain & Digital Trust',
         description:
-          'Cybersecurity, network security, digital identity, blockchain, distributed ledgers, privacy-preserving computing, secure systems and digital forensics.',
+          'Cybersecurity, Network Security, Digital Identity, Blockchain, Distributed Ledgers, Privacy-Preserving Computing, Secure Systems, Digital Forensics.',
       },
       {
         id: 'C',
         icon: 'heart',
         title: 'Allied Health & Pharmaceutical Sciences',
         description:
-          'Digital health, clinical intelligence, pharmaceutical sciences, biomedical analytics, drug discovery, health informatics and AI-enabled healthcare.',
+          'Digital Health, Clinical Intelligence, Pharmaceutical Sciences, Biomedical Analytics, Drug Discovery, Health Informatics, AI-enabled Healthcare.',
       },
       {
         id: 'D',
         icon: 'cpu',
         title: 'Embedded Intelligent Systems',
         description:
-          'Embedded systems, IoT, cyber-physical systems, edge intelligence, sensors, robotics, automation, communication and smart devices.',
+          'Embedded Systems, IoT, Cyber-Physical Systems, Edge Intelligence, Sensors, Robotics, Automation, Communication, Smart Devices.',
       },
       {
         id: 'E',
         icon: 'leaf',
         title: 'Sustainable Ecosystems & Green Initiatives',
         description:
-          'Climate-resilient systems, renewable energy, circular economy, waste management, green computing, environmental monitoring and sustainable infrastructure.',
+          'Climate-Resilient Systems, Renewable Energy, Circular Economy, Waste Management, Green Computing, Environmental Monitoring, Sustainable Infrastructure.',
       },
       {
         id: 'F',
         icon: 'atom',
         title: 'Materials, Nanotechnology, Semiconductor & Quantum Technologies',
         description:
-          'Advanced and smart materials, nanoscience, semiconductor technologies, quantum materials/computing, characterization, devices and materials informatics.',
+          'Advanced and Smart Materials, Nanoscience, Semiconductor Technologies, Quantum Materials/Computing, Characterization, Devices, Materials Informatics.',
       },
       {
         id: 'G',
         icon: 'factory',
         title: 'Industry 5.0, Smart Manufacturing & Digital Twins',
         description:
-          'Human-centric manufacturing, digital twins, smart factories, industrial AI, predictive maintenance, supply chains, robotics and resilient production systems.',
+          'Human-Centric Manufacturing, Digital Twins, Smart Factories, Industrial AI, Predictive Maintenance, Supply Chains, Robotics, Resilient Production Systems.',
       },
       {
         id: 'H',
         icon: 'network',
         title: 'Interdisciplinary Frontiers: Social Sciences, Management & Agricultural Technologies',
         description:
-          'Technology-enabled management, fintech, education, social innovation, agri-tech, smart farming, supply chains, public systems and multidisciplinary applications.',
+          'Technology-Enabled Management, Fintech, Education, Social Innovation, Agri-Tech, Smart Farming, Supply Chains, Public Systems, Multidisciplinary Applications.',
+      },
+      {
+        id: 'I',
+        icon: 'cloud',
+        title: 'Cloud Computing',
+        description:
+          'Cloud Infrastructure, Edge Computing, Cloud Security, Big Data on Cloud, Serverless Computing, Cloud-Native Applications, Scalable Architectures.',
       },
     ];
   
     const dates = [
       {
         day: '15',
-        month: 'NOV 2026',
+        month: 'JAN 2027',
         title: 'Call for Papers',
       },
       {
-        day: '15',
+        day: '20',
         month: 'FEB 2027',
         title: 'Paper Submission Deadline',
       },
@@ -168,6 +175,8 @@ export default function SubmissionGuidelinesPage() {
         'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20 M2 12h20 M12 2a15 15 0 0 1 0 20 M12 2a15 15 0 0 0 0 20',
       book:
         'M12 7C9 3 5 3 2 4v16c4-1 7 0 10 2 3-2 6-3 10-2V4c-3-1-7-1-10 3z M12 7v15',
+      cloud:
+        'M17.5 19H9a7 7 0 1 1 6.7-9h1.8a4.5 4.5 0 0 1 0 9z M12 13v6 M9 16l3-3 3 3'
     };
   
     const Icon = ({
@@ -407,7 +416,7 @@ export default function SubmissionGuidelinesPage() {
   
               <div className="my-7">
                 <p className="text-7xl md:text-8xl font-semibold tracking-tighter text-[#861f2c] leading-none">
-                  15
+                  20
                 </p>
   
                 <p className="text-lg tracking-widest font-semibold mt-3">
