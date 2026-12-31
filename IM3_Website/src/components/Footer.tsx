@@ -8,24 +8,7 @@ interface FooterProps {
 
 export default function Footer({ currentRoute, navigateTo }: FooterProps) {
   const handleNavClick = (path: string) => {
-    if (path.startsWith('#')) {
-      if (currentRoute === '/') {
-        document.querySelector(path)?.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        navigateTo('/');
-        setTimeout(() => {
-          document.querySelector(path)?.scrollIntoView({ behavior: 'smooth' });
-        }, 150);
-      }
-    } else if (path.startsWith('/#')) {
-      const anchor = path.replace('/', '');
-      navigateTo('/');
-      setTimeout(() => {
-        document.querySelector(anchor)?.scrollIntoView({ behavior: 'smooth' });
-      }, 150);
-    } else {
-      navigateTo(path);
-    }
+    navigateTo(path);
   };
 
   return (
@@ -36,6 +19,7 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
           <div className="footer-left">
             <a
               className="footer-logo-card cursor-pointer"
+              href="/"
               onClick={(e) => {
                 e.preventDefault();
                 navigateTo('/');
@@ -95,64 +79,92 @@ export default function Footer({ currentRoute, navigateTo }: FooterProps) {
               <p className="footer-nav-label">Conference Navigation</p>
               <div className="footer-buttons-group">
                 <SpecularButton
+                  href="/#tracks"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick(currentRoute === '/' ? '#tracks' : '/#tracks')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick(currentRoute === '/' ? '#tracks' : '/#tracks');
+                  }}
                 >
                   Call for Papers
                 </SpecularButton>
 
                 <SpecularButton
+                  href="/about"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick('/about')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/about');
+                  }}
                 >
                   About
                 </SpecularButton>
 
                 <SpecularButton
+                  href="/dates"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick('/dates')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/dates');
+                  }}
                 >
                   Dates
                 </SpecularButton>
-                <SpecularButton
-  size="sm"
-  radius={12}
-  followMouse
-  onClick={() => handleNavClick('/submission-guidelines')}
->
-  Submission Guidelines
-</SpecularButton>
 
                 <SpecularButton
+                  href="/submission-guidelines"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick('/registration')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/submission-guidelines');
+                  }}
                 >
+                  Submission Guidelines
+                </SpecularButton>
 
+                <SpecularButton
+                  href="/registration"
+                  size="sm"
+                  radius={12}
+                  followMouse
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/registration');
+                  }}
+                >
                   Registration
                 </SpecularButton>
 
                 <SpecularButton
+                  href="/committees"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick('/committees')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/committees');
+                  }}
                 >
                   Leadership & Committee
                 </SpecularButton>
 
                 <SpecularButton
+                  href="/advisory-committee"
                   size="sm"
                   radius={12}
                   followMouse
-                  onClick={() => handleNavClick('/advisory-committee')}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    handleNavClick('/advisory-committee');
+                  }}
                 >
                   Advisory Committee
                 </SpecularButton>

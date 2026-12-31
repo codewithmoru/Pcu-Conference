@@ -20,24 +20,7 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
 
   const handleNavClick = (path: string) => {
     setMenuOpen(false);
-    if (path.startsWith('#')) {
-      if (currentRoute === '/') {
-        document.querySelector(path)?.scrollIntoView({ behavior: 'smooth' });
-      } else {
-        navigateTo('/');
-        setTimeout(() => {
-          document.querySelector(path)?.scrollIntoView({ behavior: 'smooth' });
-        }, 150);
-      }
-    } else if (path.startsWith('/#')) {
-      const anchor = path.replace('/', '');
-      navigateTo('/');
-      setTimeout(() => {
-        document.querySelector(anchor)?.scrollIntoView({ behavior: 'smooth' });
-      }, 150);
-    } else {
-      navigateTo(path);
-    }
+    navigateTo(path);
   };
 
   return (
@@ -46,6 +29,7 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
         {/* Brand Logo */}
         <a
           className="brand cursor-pointer"
+          href="/"
           onClick={(e) => {
             e.preventDefault();
             navigateTo('/');
@@ -62,6 +46,7 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
             return (
               <a
                 key={item.label}
+                href={item.path}
                 className={`cursor-pointer ${isActive ? 'active-nav-link text-[#b91c2c] font-bold' : ''}`}
                 onClick={(e) => {
                   e.preventDefault();

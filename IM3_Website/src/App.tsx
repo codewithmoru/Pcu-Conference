@@ -183,32 +183,52 @@ function SectionHead({ eyebrow, title, note }: { eyebrow: string; title: string;
   );
 }
 
+const ROUTE_TITLES: Record<PageRoute, string> = {
+  '/': 'IEEE IM3-2027 | International Master-Mind Meet | PCU Pune',
+  '/about': 'About | IEEE IM3-2027',
+  '/dates': 'Important Dates | IEEE IM3-2027',
+  '/submission-guidelines': 'Submission Guidelines | IEEE IM3-2027',
+  '/registration': 'Registration | IEEE IM3-2027',
+  '/committees': 'Leadership & Committee | IEEE IM3-2027',
+  '/advisory-committee': 'Advisory Committee | IEEE IM3-2027',
+};
+
+function resolveRouteFromString(rawPath: string): PageRoute | null {
+  const clean = rawPath.toLowerCase().split('?')[0].split('#')[0].replace(/\/+$/, '') || '/';
+
+  switch (clean) {
+    case '/':
+      return '/';
+    case '/about':
+      return '/about';
+    case '/dates':
+      return '/dates';
+    case '/submission-guidelines':
+      return '/submission-guidelines';
+    case '/registration':
+      return '/registration';
+    case '/committees':
+    case '/committee':
+    case '/leadership':
+      return '/committees';
+    case '/advisory-committee':
+    case '/advisory':
+      return '/advisory-committee';
+    default:
+      return null;
+  }
+}
+
 function getInitialRoute(): PageRoute {
   if (typeof window === 'undefined') return '/';
-  const hash = window.location.hash.toLowerCase();
-  const path = window.location.pathname.toLowerCase();
 
-  if (hash.startsWith('#/about') || path === '/about') return '/about';
-  if (hash.startsWith('#/dates') || path === '/dates') return '/dates';
-  if (hash.startsWith('#/submission-guidelines') || path === '/submission-guidelines') return '/submission-guidelines';
-  if (hash.startsWith('#/registration') || path === '/registration') return '/registration';
-  if (
-    hash.startsWith('#/committees') ||
-    path === '/committees' ||
-    hash.startsWith('#/leadership') ||
-    path === '/leadership'
-  ) {
-    return '/committees';
+  const { hash, pathname } = window.location;
+  if (hash.startsWith('#/')) {
+    const legacyRoute = resolveRouteFromString(hash.slice(1));
+    if (legacyRoute) return legacyRoute;
   }
-  if (
-    hash.startsWith('#/advisory-committee') ||
-    path === '/advisory-committee' ||
-    hash.startsWith('#/advisory') ||
-    path === '/advisory'
-  ) {
-    return '/advisory-committee';
-  }
-  return '/';
+
+  return resolveRouteFromString(pathname) ?? '/';
 }
 
 export default function App() {
@@ -216,20 +236,37 @@ export default function App() {
   const [activeDomainIndex, setActiveDomainIndex] = useState(0);
   const carouselRef = useRef<FlexCarouselRef>(null);
 
-  // Sync route on popstate and hashchange
+  // Keep URL canonical (no # or #/ route prefixes) and sync on browser navigation
   useEffect(() => {
-    const handleLocationChange = () => {
-      setCurrentRoute(getInitialRoute());
+    const syncCanonicalUrl = () => {
+      const nextRoute = getInitialRoute();
+      if (
+        window.location.hash.startsWith('#/') ||
+        window.location.pathname !== nextRoute
+      ) {
+        const preservedHash =
+          window.location.hash && !window.location.hash.startsWith('#/')
+            ? window.location.hash
+            : '';
+        window.history.replaceState(null, '', nextRoute + preservedHash);
+      }
+      setCurrentRoute(nextRoute);
     };
 
-    window.addEventListener('hashchange', handleLocationChange);
-    window.addEventListener('popstate', handleLocationChange);
+    syncCanonicalUrl();
+    window.addEventListener('popstate', syncCanonicalUrl);
+    window.addEventListener('hashchange', syncCanonicalUrl);
 
     return () => {
-      window.removeEventListener('hashchange', handleLocationChange);
-      window.removeEventListener('popstate', handleLocationChange);
+      window.removeEventListener('popstate', syncCanonicalUrl);
+      window.removeEventListener('hashchange', syncCanonicalUrl);
     };
   }, []);
+
+  // Update document title per route
+  useEffect(() => {
+    document.title = ROUTE_TITLES[currentRoute];
+  }, [currentRoute]);
 
   // AOS (Animate On Scroll) Observer
   useEffect(() => {
@@ -267,25 +304,25 @@ export default function App() {
   }, []);
 
   const navigateTo = (path: string) => {
-    if (path.startsWith('#') && currentRoute === '/') {
-      const el = document.querySelector(path);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth' });
+    if (path.startsWith('#') || path.startsWith('/#')) {
+      const anchor = path.startsWith('/#') ? path.slice(1) : path;
+      if (currentRoute === '/') {
+        document.querySelector(anchor)?.scrollIntoView({ behavior: 'smooth' });
+        return;
       }
-      return;
-    }
 
-    if (path.startsWith('#') && currentRoute !== '/') {
-      window.location.hash = path;
+      window.history.pushState(null, '', '/');
       setCurrentRoute('/');
       setTimeout(() => {
-        document.querySelector(path)?.scrollIntoView({ behavior: 'smooth' });
+        document.querySelector(anchor)?.scrollIntoView({ behavior: 'smooth' });
       }, 150);
       return;
     }
 
-    const targetRoute = path as PageRoute;
-    window.location.hash = targetRoute === '/' ? '' : '#' + targetRoute;
+    const targetRoute = resolveRouteFromString(path) ?? '/';
+    if (window.location.pathname !== targetRoute || window.location.hash) {
+      window.history.pushState(null, '', targetRoute);
+    }
     setCurrentRoute(targetRoute);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -381,7 +418,14 @@ export default function App() {
                   <span>Learn More About IEEE IM3-2027 & PCU</span>
                   <Arrow />
                 </button>
-                <a className="text-link !mt-0" href="#tracks">
+                <a
+                  className="text-link !mt-0"
+                  href="/#tracks"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    navigateTo('#tracks');
+                  }}
+                >
                   <span>Explore Technical Tracks</span>
                   <Arrow />
                 </a>
