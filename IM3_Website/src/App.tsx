@@ -525,9 +525,16 @@ export default function App() {
                   <li>Oral and poster presentation formats</li>
                   <li>At least three independent reviewers proposed per paper</li>
                 </ul>
-                <button className="btn btn-light" type="button" disabled title="Official submission destination not yet supplied">
-                  Paper submission — link pending
+                <a
+                  className="paper-submission-link"
+                  href="https://cmt3.research.microsoft.com/IMMM2027"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                <button className="btn btn-light cursor-pointer" type="button" title="Official submission destination ">
+                  Paper Submission Link
                 </button>
+                </a>
               </div>
             </div>
           </section>

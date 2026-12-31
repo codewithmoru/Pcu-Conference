@@ -75,12 +75,11 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
 
           <a
             className="mobile-nav-cta cursor-pointer"
-            onClick={(e) => {
-              e.preventDefault();
-              handleNavClick(currentRoute === '/' ? '#tracks' : '/#tracks');
-            }}
+            href="https://cmt3.research.microsoft.com/IMMM2027"
+            target="_blank"
+            rel="noreferrer"
           >
-            <span>Call for papers</span>
+            <span>Paper Submission</span>
             <svg
               className="w-3.5 h-3.5"
               viewBox="0 0 24 24"
@@ -100,12 +99,11 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
         <a
           className="nav-cta cursor-pointer"
           title="Tracks & Call for Papers"
-          onClick={(e) => {
-            e.preventDefault();
-            handleNavClick(currentRoute === '/' ? '#tracks' : '/#tracks');
-          }}
+          href="https://cmt3.research.microsoft.com/IMMM2027"
+          target="_blank"
+          rel="noreferrer"
         >
-          <span>Call for papers</span>
+          <span>Paper Submission</span>
           <svg
             className="w-3.5 h-3.5"
             viewBox="0 0 24 24"
