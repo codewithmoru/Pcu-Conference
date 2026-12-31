@@ -740,6 +740,65 @@ export default function SubmissionGuidelinesPage() {
               </div>
             </div>
           </div>
+
+          {/* PAPER SUBMISSION LINK */}
+
+          <div
+            id="paper-submission-link"
+            className="mt-16 scroll-mt-28"
+          >
+            <div className="submission-card relative overflow-hidden rounded-3xl border border-[#e2d5d3] bg-white p-7 md:p-10 shadow-sm">
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -right-16 -top-16 w-64 h-64 rounded-full bg-[#f5eae9] opacity-80"
+              />
+
+              <div className="relative z-10 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+                <div className="max-w-2xl">
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="submission-icon w-12 h-12 rounded-xl bg-[#f5eae9] text-[#861f2c] flex items-center justify-center shrink-0">
+                      <Icon name="document" size={24} />
+                    </div>
+                    <p className="text-xs uppercase tracking-[0.2em] font-semibold text-[#861f2c]">
+                      06 / Online Submission Portal
+                    </p>
+                  </div>
+
+                  <h2 className="text-3xl md:text-4xl font-semibold tracking-tight mb-3">
+                    Paper Submission Link
+                  </h2>
+
+                  <p className="text-sm md:text-base text-gray-600 leading-relaxed">
+                    Submit your original, full-length research manuscript through the
+                    official Microsoft CMT portal for IM3-2027 peer review.
+                  </p>
+                </div>
+
+                <div className="shrink-0">
+                  <a
+                    href="https://cmt3.research.microsoft.com/IMMM2027"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-full bg-[#861f2c] border border-[#6e1823] text-white text-sm font-semibold shadow-[0_6px_18px_rgba(134,31,44,0.25)] hover:bg-[#60131d] hover:shadow-[0_10px_24px_rgba(96,19,29,0.32)] hover:-translate-y-0.5 transition-all duration-200 whitespace-nowrap"
+                  >
+                    <span>Paper Submission Link</span>
+                    <svg
+                      className="w-4 h-4 shrink-0"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2.2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 17L17 7M17 7H7M17 7V17" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
   
         </section>
       </main>
