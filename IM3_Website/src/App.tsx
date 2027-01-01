@@ -3,6 +3,7 @@ import HowItWorks, { type Step } from '@/components/ui/how-it-works';
 import FlexCarousel, { type FlexCarouselRef, EIGHT_DOMAINS_ITEMS } from '@/components/ui/FlexCarousel';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
+import QrCodeFrame from '@/components/QrCodeFrame';
 import SubmissionGuidelinesPage from '@/pages/SubmissionGuidelinesPage';
 
 // Subpage components
@@ -569,16 +570,27 @@ export default function App() {
                   <li>Oral and poster presentation formats</li>
                   <li>At least three independent reviewers proposed per paper</li>
                 </ul>
-                <a
-                  className="paper-submission-link"
-                  href="https://cmt3.research.microsoft.com/IMMM2027"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                <button className="btn btn-light cursor-pointer" type="button" title="Official submission destination ">
-                  Paper Submission Link
-                </button>
-                </a>
+                <div className="flex flex-wrap items-center gap-6">
+                  <a
+                    className="paper-submission-link"
+                    href="https://cmt3.research.microsoft.com/IMMM2027"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                  <button className="btn btn-light rounded-full cursor-pointer" type="button" title="Official submission destination ">
+                    Paper Submission Link
+                  </button>
+                  </a>
+                  <div className="flex flex-col items-center gap-2">
+                    <QrCodeFrame
+                      variant="dark"
+                      className="w-[148px] sm:w-[160px]"
+                    />
+                    <span className="text-xs font-medium text-white/95 text-center leading-snug">
+                      Scan QR for Paper Submission
+                    </span>
+                  </div>
+                </div>
               </div>
             </div>
           </section>

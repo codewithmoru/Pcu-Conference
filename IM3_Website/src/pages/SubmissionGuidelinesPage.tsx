@@ -1,3 +1,5 @@
+import QrCodeFrame from '@/components/QrCodeFrame';
+
 export default function SubmissionGuidelinesPage() {
     const guidelines = [
       {
@@ -774,7 +776,16 @@ export default function SubmissionGuidelinesPage() {
                   </p>
                 </div>
 
-                <div className="shrink-0">
+                <div className="shrink-0 flex flex-col items-center gap-4">
+                  <div className="flex flex-col items-center gap-2">
+                    <QrCodeFrame
+                      variant="light"
+                      className="w-[168px] sm:w-[184px]"
+                    />
+                    <span className="text-xs font-semibold text-[#861f2c] text-center leading-snug">
+                      Scan QR for Paper Submission
+                    </span>
+                  </div>
                   <a
                     href="https://cmt3.research.microsoft.com/IMMM2027"
                     target="_blank"

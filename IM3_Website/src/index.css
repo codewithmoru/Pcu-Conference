@@ -1424,4 +1424,105 @@ h1 em { color: var(--crimson); font-style: normal; }
   margin-top: 0 !important;
 }
 
+/* Payment-style QR code frame with one-time scan animation */
+.qr-payment-backing {
+  display: inline-block;
+  padding: 8px;
+  border-radius: 18px;
+  background: #861f2c;
+  box-shadow: 0 10px 26px rgba(96, 19, 29, 0.18);
+}
+
+.qr-payment-frame {
+  position: relative;
+  display: inline-block;
+  padding: 12px;
+  border: 1.5px solid rgba(255, 255, 255, 0.92);
+  border-radius: 14px;
+  background: transparent;
+  aspect-ratio: 1 / 1;
+}
+
+.qr-payment-frame--on-backing {
+  display: block;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.qr-payment-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 6px;
+}
+
+.qr-payment-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.qr-scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 25%;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-100%);
+  background: linear-gradient(
+    to bottom,
+    rgba(185, 28, 44, 0) 0%,
+    rgba(185, 28, 44, 0.14) 65%,
+    rgba(185, 28, 44, 0.45) 93%,
+    rgba(255, 255, 255, 0.95) 97%,
+    rgba(185, 28, 44, 0.95) 100%
+  );
+  border-bottom: 2.5px solid #b91c2c;
+  box-shadow: 0 4px 16px rgba(185, 28, 44, 0.55);
+}
+
+.qr-payment-frame.qr-scan-once {
+  animation: qr-border-pulse 1.8s ease-out 0.35s 1 both;
+}
+
+.qr-payment-frame.qr-scan-once .qr-scan-line {
+  animation: qr-scan-sweep 1.8s cubic-bezier(0.42, 0, 0.58, 1) 0.35s 1 forwards;
+}
+
+@keyframes qr-scan-sweep {
+  0% {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  10% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 1;
+    transform: translateY(300%);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(300%);
+  }
+}
+
+@keyframes qr-border-pulse {
+  0%, 100% {
+    border-color: rgba(255, 255, 255, 0.92);
+    box-shadow: 0 0 0 0 rgba(255, 255, 255, 0);
+  }
+  30%, 70% {
+    border-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.18);
+  }
+}
+
+
   

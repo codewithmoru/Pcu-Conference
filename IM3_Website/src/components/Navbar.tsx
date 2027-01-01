@@ -9,6 +9,7 @@ export default function Navbar({ currentRoute, navigateTo }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navItems = [
+    { label: 'Home', path: '/' },
     { label: 'About', path: '/about' },
     { label: 'Dates', path: '/dates' },
     { label: 'Submission Guidelines', path: '/submission-guidelines' },
