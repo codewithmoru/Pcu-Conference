@@ -18,6 +18,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    scroll-padding-top: 162px;
     overflow-x: clip;
     max-width: 100vw;
   }
@@ -45,14 +46,24 @@
 * { box-sizing: border-box; }
 .skip-link { position: fixed; left: 1rem; top: -5rem; z-index: 100; background: var(--white); padding: .8rem 1rem; border: 1px solid var(--crimson); }
 .skip-link:focus { top: 1rem; }
-.site-header { height: 78px; position: sticky; top: 0; z-index: 50; background: rgb(255 255 255 / 94%); border-bottom: 1px solid var(--border); backdrop-filter: blur(14px); }
-.nav-shell { height: 100%; max-width: var(--max); padding: 0 var(--gutter); margin: auto; display: flex; align-items: center; gap: 2rem; }
+.site-header { position: sticky; top: 0; z-index: 50; width: 100%; background: rgb(255 255 255 / 96%); border-bottom: 1px solid var(--border); backdrop-filter: blur(14px); }
+.logo-bar { width: 100%; background: var(--white); border-bottom: 1px solid var(--border); }
+.logo-bar-inner { max-width: var(--max); padding: 0.5rem var(--gutter); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: clamp(1rem, 3vw, 2.5rem); }
+.logo-group { display: flex; align-items: center; gap: clamp(1rem, 2.2vw, 2rem); min-width: 0; }
+.logo-link { display: inline-flex; align-items: center; flex: 0 0 auto; }
+.logo-item { display: block; width: auto; object-fit: contain; flex-shrink: 0; }
+.logo-pcet { height: 66px; }
+.logo-pcu { height: 62px; }
+.logo-im3 { height: 64px; }
+.logo-ieee-mh { height: 44px; max-width: 240px; }
+.nav-bar { position: relative; width: 100%; }
+.nav-shell { height: 78px; max-width: var(--max); padding: 0 var(--gutter); margin: auto; display: flex; align-items: center; gap: 2rem; }
 .brand { display: inline-flex; align-items: center; flex: 0 0 auto; width: 205px; height: 58px; overflow: hidden; }
 .brand img { width: 100%; height: 100%; display: block; object-fit: contain; object-position: left center; }
-.nav-links { display: flex; align-items: center; gap: clamp(.6rem, 1.2vw, 1.4rem); margin-left: auto; }
+.nav-links { display: flex; align-items: center; gap: clamp(.6rem, 1.2vw, 1.4rem); }
 .nav-links a { color: #3f3f46; font-size: .75rem; font-weight: 500; transition: color 0.2s ease; white-space: nowrap; }
 .nav-links a:hover { color: var(--crimson); }
-.nav-cta { height: 42px; display: inline-flex; align-items: center; gap: 0.6rem; padding: 0 1.2rem; background: var(--crimson); color: var(--white); font-size: .75rem; font-weight: 600; border-radius: 8px; transition: background 0.2s ease, transform 0.2s ease; white-space: nowrap; }
+.nav-cta { height: 42px; display: inline-flex; align-items: center; gap: 0.6rem; margin-left: auto; padding: 0 1.2rem; background: var(--crimson); color: var(--white); font-size: .75rem; font-weight: 600; border-radius: 8px; transition: background 0.2s ease, transform 0.2s ease; white-space: nowrap; }
 .nav-cta:hover { background: var(--burgundy); transform: translateY(-1px); }
 .mobile-nav-cta { display: none; }
 .menu-toggle { display: none; border: 0; background: transparent; width: 44px; height: 44px; padding: 12px; }
@@ -760,7 +771,14 @@ h1 em { color: var(--crimson); font-style: normal; }
 [data-aos][data-aos-delay="500"] { transition-delay: 500ms; }
 
 @media (max-width: 980px) {
-  .nav-links { display: none; position: absolute; top: 78px; inset-inline: 0; background: var(--white); padding: 2rem var(--gutter); border-bottom: 1px solid var(--border); flex-direction: column; align-items: flex-start; }
+  html { scroll-padding-top: 147px; }
+  .logo-bar-inner { padding: 0.45rem var(--gutter); gap: 1rem; }
+  .logo-group { gap: clamp(0.65rem, 1.8vw, 1.25rem); }
+  .logo-pcet { height: 52px; }
+  .logo-pcu { height: 48px; }
+  .logo-im3 { height: 50px; }
+  .logo-ieee-mh { height: 32px; max-width: 175px; }
+  .nav-links { display: none; position: absolute; top: 100%; inset-inline: 0; background: var(--white); padding: 2rem var(--gutter); border-bottom: 1px solid var(--border); flex-direction: column; align-items: flex-start; }
   .nav-links.open { display: flex; }.nav-cta { margin-left: auto; }.menu-toggle { display: block; order: -1; cursor: pointer; }
   .hero-art { min-height: 520px; max-width: 100%; overflow: hidden; }
   .orbit-one { width: min(30vw, 250px); }
@@ -777,7 +795,14 @@ h1 em { color: var(--crimson); font-style: normal; }
 }
 
 @media (max-width: 680px) {
-  .site-header { height: 68px; }.nav-shell { gap: .5rem; justify-content: flex-start; }.nav-links { top: 68px; }.nav-cta { display: none; }
+  html { scroll-padding-top: 122px; }
+  .logo-bar-inner { padding: 0.4rem 0.75rem; gap: 0.5rem; }
+  .logo-group { gap: 0.45rem; }
+  .logo-pcet { height: 42px; }
+  .logo-pcu { height: 40px; }
+  .logo-im3 { height: 42px; }
+  .logo-ieee-mh { height: 24px; max-width: 132px; }
+  .nav-shell { height: 68px; gap: .5rem; justify-content: flex-start; }.nav-links { top: 100%; }.nav-cta { display: none; }
   .mobile-nav-cta { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.75rem 1.4rem; background: var(--crimson); color: var(--white) !important; font-size: 0.8rem; font-weight: 600; border-radius: 8px; margin-top: 0.5rem; }
   .brand { width: 150px; height: 48px; }
   .hero { min-height: auto; }.hero-grid { min-height: auto; padding-top: 1rem; width: 100%; overflow: hidden; }
